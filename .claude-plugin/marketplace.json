@@ -22,10 +22,10 @@
       "license": "Proprietary"
     },
     {
-      "name": "ab-initio-to-databricks",
+      "name": "pulseconvert-ab-initio-to-databricks",
       "source": "./ab-initio-to-databricks",
       "description": "Ab Initio to Databricks & Lakehouse Migration Engine",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "Office Solution AI Labs",
         "email": "admin@innovationalofficesolution.com"
