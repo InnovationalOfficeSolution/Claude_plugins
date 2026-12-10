@@ -1,0 +1,40 @@
+{
+  "name": "ab-initio-to-databricks",
+  "version": "1.0.0",
+  "description": "Ab Initio to Databricks & Lakehouse Migration Engine: assess .mp graphs, Conduct>It Plans, DML schemas, and EME metadata, estimate sprint complexity, translate Rollup/Reformat/DML to PySpark, Delta Live Tables & Unity Catalog, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/ab-initio-to-databricks/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/ChatGPT_Addins",
+  "license": "Proprietary",
+  "keywords": [
+    "Ab Initio to Databricks",
+    "Convert Ab Initio to Databricks",
+    "Ab Initio Migration",
+    "Ab Initio to PySpark",
+    "Ab Initio MP Graphs",
+    "Conduct>It Plans to Workflows",
+    "Ab Initio DML to Unity Catalog",
+    "Ab Initio Rollup to PySpark",
+    "Ab Initio Reformat to DLT",
+    "Ab Initio Scan to Spark",
+    "EME Metadata Lineage",
+    "PSet Parameter Sets",
+    "Co>Operating System Retirement",
+    "Delta Live Tables",
+    "DLT Pipelines",
+    "Databricks Workflows",
+    "Databricks Asset Bundles",
+    "Unity Catalog",
+    "Databricks Lakehouse",
+    "Photon Engine",
+    "Liquid Clustering",
+    "ETL Migration",
+    "ETL Modernization",
+    "Data Pipeline Migration"
+  ]
+}

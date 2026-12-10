@@ -1,0 +1,37 @@
+{
+  "name": "office-solution-ai-labs",
+  "owner": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com"
+  },
+  "metadata": {
+    "description": "Pulse Convert Enterprise Data & BI Migration Plugins for Claude Code by Office Solution AI Labs",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "informatica-to-databricks",
+      "source": "./informatica-to-databricks",
+      "description": "Informatica to Databricks & Lakehouse Migration Engine",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "ab-initio-to-databricks",
+      "source": "./ab-initio-to-databricks",
+      "description": "Ab Initio to Databricks & Lakehouse Migration Engine",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    }
+  ]
+}
