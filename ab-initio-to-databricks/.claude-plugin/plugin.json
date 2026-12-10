@@ -1,6 +1,6 @@
 {
   "name": "pulseconvert-ab-initio-to-databricks",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Ab Initio to Databricks & Lakehouse Migration Engine: assess .mp graphs, Conduct>It Plans, DML schemas, and EME metadata, estimate sprint complexity, translate Rollup/Reformat/DML to PySpark, Delta Live Tables & Unity Catalog, and schedule migration audits.",
   "author": {
     "name": "Office Solution AI Labs",
