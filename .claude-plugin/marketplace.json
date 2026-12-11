@@ -73,7 +73,7 @@
       "name": "pulseconvert-crystal-reports-to-powerbi",
       "source": "./pulseconvert-crystal-reports-to-powerbi",
       "description": "PulseConvert Crystal Reports to Power BI Migration Engine",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "Office Solution AI Labs",
         "email": "admin@innovationalofficesolution.com"

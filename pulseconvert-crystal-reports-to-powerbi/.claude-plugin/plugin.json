@@ -1,6 +1,6 @@
 {
   "name": "pulseconvert-crystal-reports-to-powerbi",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "PulseConvert Crystal Reports to Power BI Migration Engine: inspect .rpt transpilation specs, size subreports & stored procedures, map Crystal syntax formulas & running totals to Power BI Paginated (RDL), and schedule audits.",
   "author": {
     "name": "Office Solution AI Labs",
@@ -16,7 +16,7 @@
     "Crystal Reports to Power BI",
     "RPT to RDL",
     "Power BI Paginated Reports",
-    "Crystal Syntax to VB.NET",
+    "Crystal Syntax to RDL",
     "Subreport Migration",
     "Running Totals RDL",
     "SAP Crystal Reports",
