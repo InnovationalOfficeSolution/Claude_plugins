@@ -1,0 +1,26 @@
+{
+  "name": "pulseconvert-ssrs-to-powerbi",
+  "version": "1.0.0",
+  "description": "PulseConvert SSRS to Power BI Migration Engine: inspect .rdl definitions, shared datasets, VB expressions & subreports, estimate sprint complexity & capacity sizing, map Tablix & expressions to Power BI Paginated Reports, and schedule audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/ssrs-to-powerbi/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "SSRS to Power BI",
+    "RDL Migration",
+    "Power BI Paginated Reports",
+    "Tablix Matrix Migration",
+    "VB Expressions to Power BI",
+    "Shared Datasets",
+    "SSRS Subreports",
+    "SQL Server Reporting Services",
+    "BI Modernization"
+  ]
+}
