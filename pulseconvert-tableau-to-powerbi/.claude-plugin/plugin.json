@@ -1,0 +1,31 @@
+{
+  "name": "pulseconvert-tableau-to-powerbi",
+  "version": "1.0.0",
+  "description": "PulseConvert Tableau to Power BI Migration Engine: inspect .twb/.twbx workbooks, Hyper extracts, LOD expressions, Table Calculations, and RLS, estimate sprint complexity, translate LOD/Table Calcs to DAX & Direct Lake, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/tableau-to-powerbi/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "Tableau to Power BI",
+    "Convert Tableau to Power BI",
+    "Tableau Migration",
+    "Tableau LOD to DAX",
+    "FIXED INCLUDE EXCLUDE to DAX",
+    "Tableau Table Calculations to DAX",
+    "Hyper Extracts to Power BI",
+    "Tableau Prep to Power BI",
+    "TWB TWBX Migration",
+    "Power BI Direct Lake",
+    "Microsoft Fabric",
+    "DAX Modeling",
+    "Row Level Security Migration",
+    "BI Modernization"
+  ]
+}

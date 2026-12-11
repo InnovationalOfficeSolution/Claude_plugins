@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tableau-to-powerbi": {
+      "type": "http",
+      "url": "https://mcp.innovationalofficesolution.com/tableau-to-powerbi"
+    }
+  }
+}
