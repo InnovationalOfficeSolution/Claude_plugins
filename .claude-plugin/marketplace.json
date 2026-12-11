@@ -116,6 +116,42 @@
       },
       "homepage": "https://innovationalofficesolution.com/",
       "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-sas-to-fabric",
+      "source": "./pulseconvert-sas-to-fabric",
+      "description": "PulseConvert SAS to Microsoft Fabric Migration Engine",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-ssrs-to-powerbi",
+      "source": "./pulseconvert-ssrs-to-powerbi",
+      "description": "PulseConvert SSRS to Power BI Migration Engine",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-ssis-to-fabric",
+      "source": "./pulseconvert-ssis-to-fabric",
+      "description": "PulseConvert SSIS to Microsoft Fabric Migration Engine",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
     }
   ]
 }

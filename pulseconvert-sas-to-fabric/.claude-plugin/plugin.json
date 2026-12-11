@@ -1,0 +1,26 @@
+{
+  "name": "pulseconvert-sas-to-fabric",
+  "version": "1.0.0",
+  "description": "PulseConvert SAS to Microsoft Fabric Migration Engine: inspect .sas programs, macros, PROC SQL & SAS7BDAT datasets, estimate sprint complexity, translate DATA steps & macros to Fabric PySpark & Spark SQL, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/sas-to-fabric/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "SAS to Microsoft Fabric",
+    "SAS Migration",
+    "SAS to PySpark",
+    "SAS to Spark SQL",
+    "SAS7BDAT to Delta",
+    "PROC SQL Migration",
+    "SAS Macro Modernization",
+    "Microsoft Fabric",
+    "ETL Modernization"
+  ]
+}

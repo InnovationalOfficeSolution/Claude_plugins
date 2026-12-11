@@ -1,0 +1,26 @@
+{
+  "name": "pulseconvert-ssis-to-fabric",
+  "version": "1.0.0",
+  "description": "PulseConvert SSIS to Microsoft Fabric Migration Engine: inspect .dtsx packages, Control Flow tasks, Data Flow transforms & Script Tasks, estimate sprint complexity, map to Fabric Data Factory, Dataflows Gen2 & Lakehouse Notebooks, and schedule audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/ssis-to-fabric/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "SSIS to Microsoft Fabric",
+    "SSIS Migration",
+    "DTSX Migration",
+    "SSIS to Data Factory",
+    "SSIS to Dataflows Gen2",
+    "SSIS to PySpark",
+    "Microsoft Fabric",
+    "Control Flow Data Flow",
+    "ETL Modernization"
+  ]
+}
