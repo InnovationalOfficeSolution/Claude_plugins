@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "alteryx-to-fabric": {
+      "type": "http",
+      "url": "https://mcp.innovationalofficesolution.com/alteryx-to-fabric"
+    }
+  }
+}

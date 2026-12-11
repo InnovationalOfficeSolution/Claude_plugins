@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "qlikview-to-powerbi": {
+      "type": "http",
+      "url": "https://mcp.innovationalofficesolution.com/qlikview-to-powerbi"
+    }
+  }
+}

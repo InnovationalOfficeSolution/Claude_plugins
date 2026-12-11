@@ -1,0 +1,26 @@
+{
+  "name": "pulseconvert-cognos-to-powerbi",
+  "version": "1.0.0",
+  "description": "PulseConvert IBM Cognos to Power BI Migration Engine: assess Report Studio reports, Framework Manager packages, DMR models & bursting, estimate sprint effort, convert query subjects & prompt macros to DAX, and book migration reviews.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/cognos-to-powerbi/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "IBM Cognos to Power BI",
+    "Cognos Migration",
+    "Framework Manager to DAX",
+    "Cognos Report Studio",
+    "DMR Dimensional Model",
+    "Cognos Bursting",
+    "Power BI Semantic Model",
+    "Direct Lake",
+    "BI Modernization"
+  ]
+}

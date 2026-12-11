@@ -1,0 +1,25 @@
+{
+  "name": "pulseconvert-sap-bo-to-powerbi",
+  "version": "1.0.0",
+  "description": "PulseConvert SAP BusinessObjects to Power BI Migration Engine: evaluate Webi documents & .unv/.unx Universes, score contexts & derived tables, map @Prompt/@Select & merged dimensions to Power BI DAX, and book architecture consults.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/sap-bo-to-powerbi/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "SAP BusinessObjects to Power BI",
+    "Webi to Power BI",
+    "Universe UNV UNX Migration",
+    "SAP BO Migration",
+    "Universe Contexts to DAX",
+    "Merged Dimensions Power BI",
+    "SAP BW to Power BI",
+    "BI Modernization"
+  ]
+}

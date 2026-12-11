@@ -1,0 +1,25 @@
+{
+  "name": "pulseconvert-microstrategy-to-powerbi",
+  "version": "1.0.0",
+  "description": "PulseConvert MicroStrategy to Power BI Migration Engine: inspect Dossiers, Report Services Documents & Intelligent Cubes, estimate sprint effort, translate level/compound metrics & security filters to DAX/RLS, and schedule audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/microstrategy-to-powerbi/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "MicroStrategy to Power BI",
+    "MicroStrategy Migration",
+    "Dossiers to Power BI",
+    "Intelligent Cubes to Power BI",
+    "Level Metrics to DAX",
+    "Security Filters to RLS",
+    "Report Services Documents",
+    "BI Modernization"
+  ]
+}

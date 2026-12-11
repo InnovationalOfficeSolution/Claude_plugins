@@ -1,0 +1,26 @@
+{
+  "name": "pulseconvert-alteryx-to-fabric",
+  "version": "1.0.0",
+  "description": "PulseConvert Alteryx to Microsoft Fabric Migration Engine: analyze .yxmd workflows, .yxmc macros, In-DB & spatial nodes, estimate sprint complexity, map to Fabric Data Factory, Dataflows Gen2 & PySpark, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/alteryx-to-fabric/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "Alteryx to Microsoft Fabric",
+    "Alteryx Migration",
+    "Alteryx to PySpark",
+    "Alteryx to Dataflows Gen2",
+    "YXMD YXMC Migration",
+    "In-DB to Fabric",
+    "Microsoft Fabric",
+    "Data Factory Pipelines",
+    "ETL Modernization"
+  ]
+}

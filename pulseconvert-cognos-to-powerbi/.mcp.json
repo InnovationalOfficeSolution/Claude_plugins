@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cognos-to-powerbi": {
+      "type": "http",
+      "url": "https://mcp.innovationalofficesolution.com/cognos-to-powerbi"
+    }
+  }
+}

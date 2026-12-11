@@ -1,0 +1,25 @@
+{
+  "name": "pulseconvert-qlikview-to-powerbi",
+  "version": "1.0.0",
+  "description": "PulseConvert QlikView to Power BI Migration Engine: inspect .qvw/.qvf apps, Set Analysis, QVD scripts & Section Access, estimate Star Schema effort, translate Set Analysis & AGGR() to DAX/Power Query M, and schedule audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/qlikview-to-powerbi/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "QlikView to Power BI",
+    "Qlik Sense to Power BI",
+    "Set Analysis to DAX",
+    "AGGR to DAX",
+    "QVD to Power BI",
+    "Section Access to RLS",
+    "QVW QVF Migration",
+    "BI Modernization"
+  ]
+}

@@ -44,6 +44,78 @@
       },
       "homepage": "https://innovationalofficesolution.com/",
       "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-alteryx-to-fabric",
+      "source": "./pulseconvert-alteryx-to-fabric",
+      "description": "PulseConvert Alteryx to Microsoft Fabric Migration Engine",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-cognos-to-powerbi",
+      "source": "./pulseconvert-cognos-to-powerbi",
+      "description": "PulseConvert IBM Cognos to Power BI Migration Engine",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-crystal-reports-to-powerbi",
+      "source": "./pulseconvert-crystal-reports-to-powerbi",
+      "description": "PulseConvert Crystal Reports to Power BI Migration Engine",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-sap-bo-to-powerbi",
+      "source": "./pulseconvert-sap-bo-to-powerbi",
+      "description": "PulseConvert SAP BusinessObjects to Power BI Migration Engine",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-microstrategy-to-powerbi",
+      "source": "./pulseconvert-microstrategy-to-powerbi",
+      "description": "PulseConvert MicroStrategy to Power BI Migration Engine",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-qlikview-to-powerbi",
+      "source": "./pulseconvert-qlikview-to-powerbi",
+      "description": "PulseConvert QlikView to Power BI Migration Engine",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
     }
   ]
 }

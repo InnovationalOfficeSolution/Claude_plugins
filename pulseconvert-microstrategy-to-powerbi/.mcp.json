@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "microstrategy-to-powerbi": {
+      "type": "http",
+      "url": "https://mcp.innovationalofficesolution.com/microstrategy-to-powerbi"
+    }
+  }
+}
