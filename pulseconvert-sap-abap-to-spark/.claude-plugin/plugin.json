@@ -1,0 +1,26 @@
+{
+  "name": "pulseconvert-sap-abap-to-spark",
+  "version": "1.0.0",
+  "description": "PulseConvert SAP ABAP to Spark Accelerator: inspect custom Z/Y ABAP reports, Function Modules (RFC/BAPI), AMDP procedures & internal table loops, estimate transpilation complexity & cluster sizing, translate ABAP logic to PySpark DataFrames, and schedule audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/sap-abap-to-spark/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "SAP ABAP to Spark",
+    "ABAP to PySpark",
+    "FOR ALL ENTRIES to Spark",
+    "AMDP to PySpark",
+    "Internal Table Loop Transpiler",
+    "SAP BAPI RFC Extraction",
+    "Fabric Spark Notebooks",
+    "Apache Spark",
+    "Code Modernization"
+  ]
+}
