@@ -1,0 +1,31 @@
+{
+  "name": "pulseconvert-excel-to-power-platform",
+  "version": "1.0.0",
+  "description": "PulseConvert Excel to Power Platform Accelerator: assess Excel .xlsx/.xlsm workbooks, VBA macros, UserForms, formulas, Power Query, pivot tables, and shared-workbook processes, estimate sprint complexity, translate to Power Apps, Power Fx, Dataverse, Power Automate flows & Power BI, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/excel-to-power-platform/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "Excel to Power Platform",
+    "Excel Migration",
+    "VBA to Power Automate",
+    "VBA Macros to Power Fx",
+    "Excel UserForms to Power Apps",
+    "Excel to Dataverse",
+    "Excel Formulas to Power Fx",
+    "Power Query to Dataflows",
+    "Pivot Tables to Power BI",
+    "Power Apps",
+    "Power Automate",
+    "Microsoft Dataverse",
+    "End-User Computing Modernization",
+    "Low-Code Modernization"
+  ]
+}
