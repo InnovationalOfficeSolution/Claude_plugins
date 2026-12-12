@@ -524,6 +524,18 @@
       },
       "homepage": "https://innovationalofficesolution.com/",
       "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-azure-ml-to-databricks",
+      "source": "./pulseconvert-azure-ml-to-databricks",
+      "description": "PulseConvert Azure ML to Databricks Migration",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
     }
   ]
 }

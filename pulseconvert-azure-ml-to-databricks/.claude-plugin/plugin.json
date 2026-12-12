@@ -1,0 +1,30 @@
+{
+  "name": "pulseconvert-azure-ml-to-databricks",
+  "version": "1.0.0",
+  "description": "PulseConvert Azure ML to Databricks Migration: assess Azure Machine Learning workspaces, SDK v1/v2 training jobs, pipelines, environments, compute, data assets, model registry, managed online/batch endpoints, AutoML, and prompt flow, estimate sprint complexity, translate to Databricks MLflow, Unity Catalog models & features, Mosaic AI Model Serving, Lakeflow Jobs & Databricks AutoML, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/azure-ml-to-databricks/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "Azure ML to Databricks",
+    "Azure Machine Learning Migration",
+    "AzureML SDK to MLflow",
+    "Azure ML Pipelines to Lakeflow Jobs",
+    "Azure ML Endpoints to Model Serving",
+    "Azure ML Model Registry to Unity Catalog",
+    "Azure AutoML to Databricks AutoML",
+    "Prompt Flow to Mosaic AI Agent Framework",
+    "MLflow",
+    "Mosaic AI Model Serving",
+    "Unity Catalog",
+    "Databricks Lakehouse",
+    "MLOps Modernization"
+  ]
+}
