@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "talend-to-databricks": {
+      "type": "http",
+      "url": "https://mcp.innovationalofficesolution.com/talend-to-databricks"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "pulseconvert-emr-to-databricks",
+  "version": "1.0.0",
+  "description": "PulseConvert EMR to Databricks Migration Toolkit: assess AWS EMR Spark/Hive/Presto/Trino steps, bootstrap actions, EMR Serverless jobs, and Glue Data Catalog bindings, estimate sprint complexity, translate to Databricks Photon, Unity Catalog, Delta Lake & Workflows, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/emr-to-databricks/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "EMR to Databricks",
+    "AWS EMR Migration",
+    "EMR Spark to Databricks",
+    "Glue Catalog to Unity Catalog",
+    "Databricks Photon",
+    "Delta Lake",
+    "Databricks Workflows",
+    "AWS Modernization"
+  ]
+}

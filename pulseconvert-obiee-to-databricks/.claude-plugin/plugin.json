@@ -1,0 +1,23 @@
+{
+  "name": "pulseconvert-obiee-to-databricks",
+  "version": "1.0.0",
+  "description": "PulseConvert OBIEE to Databricks Migration Engine: assess Oracle BI Enterprise Edition (OBIEE) RPD semantic layers, BMM logical models, Answers analyses, and session variables, estimate sprint complexity, translate to Databricks SQL, Unity Catalog & AI/BI Dashboards, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/obiee-to-databricks/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "OBIEE to Databricks",
+    "OBIEE Migration",
+    "OBIEE RPD to Unity Catalog",
+    "BMM to Databricks SQL",
+    "AI BI Dashboards",
+    "Oracle BI Modernization"
+  ]
+}

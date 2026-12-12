@@ -1,0 +1,25 @@
+{
+  "name": "pulseconvert-talend-to-databricks",
+  "version": "1.0.0",
+  "description": "PulseConvert Talend to Databricks Converter: assess Talend Open Studio / Talend Cloud .item jobs, tMap/tJoin/tAggregateRow components, context variables, and Java routines, estimate sprint complexity, translate to Databricks PySpark, Delta Live Tables & Workflows, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/talend-to-databricks/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "Talend to Databricks",
+    "Talend Migration",
+    "Talend tMap to PySpark",
+    "Talend Context to Widgets",
+    "Delta Live Tables",
+    "Databricks Workflows",
+    "Unity Catalog",
+    "ETL Modernization"
+  ]
+}

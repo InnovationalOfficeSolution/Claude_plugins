@@ -1,0 +1,25 @@
+{
+  "name": "pulseconvert-hive-metastore-to-databricks",
+  "version": "1.0.0",
+  "description": "PulseConvert Hive Metastore to Databricks Migration Accelerator: assess legacy Hive Metastore (HMS) catalogs, external/managed tables, SerDe definitions, partitions, and Ranger/Sentry ACLs, estimate sprint complexity, translate to Databricks Unity Catalog & Delta Lake, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/hive-metastore-to-databricks/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "Hive Metastore to Databricks",
+    "HMS Migration",
+    "Unity Catalog",
+    "Delta Lake",
+    "SerDe to Delta",
+    "Ranger ACL to Unity Catalog",
+    "Databricks Lakehouse",
+    "Metadata Modernization"
+  ]
+}

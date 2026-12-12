@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "obiee-to-databricks": {
+      "type": "http",
+      "url": "https://mcp.innovationalofficesolution.com/obiee-to-databricks"
+    }
+  }
+}

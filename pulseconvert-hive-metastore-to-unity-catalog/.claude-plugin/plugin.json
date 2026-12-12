@@ -1,0 +1,24 @@
+{
+  "name": "pulseconvert-hive-metastore-to-unity-catalog",
+  "version": "1.0.0",
+  "description": "PulseConvert Hive Metastore to Unity Catalog Migration Accelerator: assess Databricks workspace-local hive_metastore tables, mounts (DBFS), legacy table ACLs, and notebooks/jobs, estimate sprint complexity, upgrade via UCX & SYNC patterns to Unity Catalog, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/hive-metastore-to-unity-catalog/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "Hive Metastore to Unity Catalog",
+    "UCX Migration",
+    "DBFS Mounts to External Locations",
+    "SYNC to Unity Catalog",
+    "Table ACL Upgrade",
+    "Databricks Unity Catalog",
+    "Governance Modernization"
+  ]
+}

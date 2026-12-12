@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "airflow-to-databricks": {
+      "type": "http",
+      "url": "https://mcp.innovationalofficesolution.com/airflow-to-databricks"
+    }
+  }
+}

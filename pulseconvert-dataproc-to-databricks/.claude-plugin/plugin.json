@@ -1,0 +1,25 @@
+{
+  "name": "pulseconvert-dataproc-to-databricks",
+  "version": "1.0.0",
+  "description": "PulseConvert Dataproc to Databricks Migration Toolkit: assess Google Cloud Dataproc Spark/PySpark jobs, Hive/Presto workloads, initialization actions, and GCS connectors, estimate sprint complexity, translate to Databricks Photon, Unity Catalog, Delta Lake & Workflows, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/dataproc-to-databricks/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "Dataproc to Databricks",
+    "GCP Dataproc Migration",
+    "PySpark to Databricks",
+    "GCS to Unity Catalog",
+    "Databricks Photon",
+    "Delta Lake",
+    "Databricks Workflows",
+    "Cloud Modernization"
+  ]
+}

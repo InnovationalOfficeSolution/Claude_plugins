@@ -1,0 +1,24 @@
+{
+  "name": "pulseconvert-airflow-to-databricks",
+  "version": "1.0.0",
+  "description": "PulseConvert Airflow to Databricks Workflows Migration: assess Apache Airflow Python DAGs, operators, sensors, XComs, and TaskGroups, estimate sprint complexity, translate to Databricks Workflows & Databricks Asset Bundles (DABs), and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/airflow-to-databricks/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "Airflow to Databricks",
+    "Airflow Migration",
+    "Airflow DAGs to Workflows",
+    "Databricks Asset Bundles",
+    "Sensors to File Triggers",
+    "XCom to Task Values",
+    "Workflow Modernization"
+  ]
+}

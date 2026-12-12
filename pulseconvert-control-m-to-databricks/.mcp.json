@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "control-m-to-databricks": {
+      "type": "http",
+      "url": "https://mcp.innovationalofficesolution.com/control-m-to-databricks"
+    }
+  }
+}

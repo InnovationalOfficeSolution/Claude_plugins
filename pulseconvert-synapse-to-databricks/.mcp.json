@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "synapse-to-databricks": {
+      "type": "http",
+      "url": "https://mcp.innovationalofficesolution.com/synapse-to-databricks"
+    }
+  }
+}

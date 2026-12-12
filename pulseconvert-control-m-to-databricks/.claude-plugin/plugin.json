@@ -1,0 +1,24 @@
+{
+  "name": "pulseconvert-control-m-to-databricks",
+  "version": "1.0.0",
+  "description": "PulseConvert Control-M to Databricks Workflows Migration: assess Control-M XML/JSON job definitions, SMART folders, calendars, cyclic jobs, and IN/OUT conditions, estimate sprint complexity, translate to Databricks Workflows & Asset Bundles (DABs), and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/control-m-to-databricks/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "Control-M to Databricks",
+    "Control-M Migration",
+    "Control-M to Databricks Workflows",
+    "Databricks Asset Bundles",
+    "Job Orchestration Modernization",
+    "SMART Folders",
+    "Workflow Migration"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "pulseconvert-bigquery-to-databricks",
+  "version": "1.0.0",
+  "description": "PulseConvert BigQuery to Databricks Migration Toolkit: assess BigQuery Standard/Legacy SQL, BigQuery ML, scheduled queries, partitioned/clustered tables, and nested STRUCT/ARRAY schemas, estimate sprint complexity, translate to Databricks SQL, PySpark, Delta Live Tables & Unity Catalog, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/bigquery-to-databricks/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "BigQuery to Databricks",
+    "BigQuery Migration",
+    "BigQuery SQL to Spark SQL",
+    "STRUCT ARRAY to Delta",
+    "Scheduled Queries to Workflows",
+    "Databricks SQL",
+    "Unity Catalog",
+    "Liquid Clustering",
+    "Warehouse Modernization"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sagemaker-to-databricks": {
+      "type": "http",
+      "url": "https://mcp.innovationalofficesolution.com/sagemaker-to-databricks"
+    }
+  }
+}

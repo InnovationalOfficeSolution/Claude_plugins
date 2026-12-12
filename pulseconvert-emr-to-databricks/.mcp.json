@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "emr-to-databricks": {
+      "type": "http",
+      "url": "https://mcp.innovationalofficesolution.com/emr-to-databricks"
+    }
+  }
+}

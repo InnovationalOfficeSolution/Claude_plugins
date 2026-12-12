@@ -1,0 +1,23 @@
+{
+  "name": "pulseconvert-businessobjects-to-databricks",
+  "version": "1.0.0",
+  "description": "PulseConvert BusinessObjects to Databricks Migration Engine: assess SAP BusinessObjects Universes (.unx/.unv), WebI report queries, derived tables, and @Prompt/@Aggregate_Aware logic, estimate sprint complexity, translate to Databricks SQL, Unity Catalog Metric Views & AI/BI Dashboards, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/businessobjects-to-databricks/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "BusinessObjects to Databricks",
+    "SAP BO Migration",
+    "UNX UNV to Unity Catalog",
+    "WebI to Databricks SQL",
+    "AI BI Dashboards",
+    "Semantic Layer Modernization"
+  ]
+}
