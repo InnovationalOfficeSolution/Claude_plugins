@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ssas-to-fabric": {
+      "type": "http",
+      "url": "https://mcp.innovationalofficesolution.com/ssas-to-fabric"
+    }
+  }
+}

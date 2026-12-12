@@ -10,9 +10,9 @@
   },
   "plugins": [
     {
-      "name": "informatica-to-databricks",
-      "source": "./informatica-to-databricks",
-      "description": "Informatica to Databricks & Lakehouse Migration Engine",
+      "name": "pulseconvert-informatica-to-databricks",
+      "source": "./pulseconvert-informatica-to-databricks",
+      "description": "PulseConvert Informatica to Databricks & Lakehouse Migration Engine",
       "version": "1.0.0",
       "author": {
         "name": "Office Solution AI Labs",
@@ -37,18 +37,6 @@
       "name": "pulseconvert-tableau-to-powerbi",
       "source": "./pulseconvert-tableau-to-powerbi",
       "description": "PulseConvert Tableau to Power BI Migration Engine",
-      "version": "1.0.0",
-      "author": {
-        "name": "Office Solution AI Labs",
-        "email": "admin@innovationalofficesolution.com"
-      },
-      "homepage": "https://innovationalofficesolution.com/",
-      "license": "Proprietary"
-    },
-    {
-      "name": "pulseconvert-tableau-to-databricks",
-      "source": "./pulseconvert-tableau-to-databricks",
-      "description": "PulseConvert Tableau to Databricks Accelerator",
       "version": "1.0.0",
       "author": {
         "name": "Office Solution AI Labs",
@@ -142,30 +130,6 @@
       "license": "Proprietary"
     },
     {
-      "name": "pulseconvert-sap-reporting-to-fabric",
-      "source": "./pulseconvert-sap-reporting-to-fabric",
-      "description": "PulseConvert SAP Reporting to Fabric Modernization Accelerator",
-      "version": "1.0.0",
-      "author": {
-        "name": "Office Solution AI Labs",
-        "email": "admin@innovationalofficesolution.com"
-      },
-      "homepage": "https://innovationalofficesolution.com/",
-      "license": "Proprietary"
-    },
-    {
-      "name": "pulseconvert-sap-data-ingestion-to-fabric",
-      "source": "./pulseconvert-sap-data-ingestion-to-fabric",
-      "description": "PulseConvert SAP Data Ingestion Accelerator for Fabric",
-      "version": "1.0.0",
-      "author": {
-        "name": "Office Solution AI Labs",
-        "email": "admin@innovationalofficesolution.com"
-      },
-      "homepage": "https://innovationalofficesolution.com/",
-      "license": "Proprietary"
-    },
-    {
       "name": "pulseconvert-ssrs-to-powerbi",
       "source": "./pulseconvert-ssrs-to-powerbi",
       "description": "PulseConvert SSRS to Power BI Migration Engine",
@@ -181,6 +145,162 @@
       "name": "pulseconvert-ssis-to-fabric",
       "source": "./pulseconvert-ssis-to-fabric",
       "description": "PulseConvert SSIS to Microsoft Fabric Migration Engine",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-oracle-to-fabric",
+      "source": "./pulseconvert-oracle-to-fabric",
+      "description": "PulseConvert Oracle to Microsoft Fabric Migration Engine",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-sql-to-fabric",
+      "source": "./pulseconvert-sql-to-fabric",
+      "description": "PulseConvert SQL Server to Microsoft Fabric Migration Engine",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-azure-to-fabric",
+      "source": "./pulseconvert-azure-to-fabric",
+      "description": "PulseConvert Azure Synapse & ADF to Microsoft Fabric Consolidation Engine",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-informatica-to-fabric",
+      "source": "./pulseconvert-informatica-to-fabric",
+      "description": "PulseConvert Informatica to Microsoft Fabric Migration Engine",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-ssas-to-fabric",
+      "source": "./pulseconvert-ssas-to-fabric",
+      "description": "PulseConvert SSAS to Microsoft Fabric Migration Engine",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-uipath-to-power-automate",
+      "source": "./pulseconvert-uipath-to-power-automate",
+      "description": "PulseConvert UiPath to Power Automate Migration Engine",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-uipath-to-fabric",
+      "source": "./pulseconvert-uipath-to-fabric",
+      "description": "PulseConvert UiPath to Microsoft Fabric Migration Engine",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-ms-access-to-fabric",
+      "source": "./pulseconvert-ms-access-to-fabric",
+      "description": "PulseConvert MS Access to Microsoft Fabric Migration Engine",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-sap-to-fabric",
+      "source": "./pulseconvert-sap-to-fabric",
+      "description": "PulseConvert SAP to Fabric Data Model Accelerator",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-sap-abap-to-spark",
+      "source": "./pulseconvert-sap-abap-to-spark",
+      "description": "PulseConvert SAP ABAP to Spark Accelerator",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-tableau-to-databricks",
+      "source": "./pulseconvert-tableau-to-databricks",
+      "description": "PulseConvert Tableau to Databricks Accelerator",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-sap-reporting-to-fabric",
+      "source": "./pulseconvert-sap-reporting-to-fabric",
+      "description": "PulseConvert SAP Reporting to Fabric Modernization Accelerator",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-sap-data-ingestion-to-fabric",
+      "source": "./pulseconvert-sap-data-ingestion-to-fabric",
+      "description": "PulseConvert SAP Data Ingestion Accelerator for Fabric",
       "version": "1.0.0",
       "author": {
         "name": "Office Solution AI Labs",
