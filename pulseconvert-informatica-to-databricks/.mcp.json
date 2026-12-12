@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "informatica-to-databricks": {
-      "type": "http",
-      "url": "https://mcp.innovationalofficesolution.com/informatica-to-databricks"
-    }
-  }
-}

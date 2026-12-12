@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "uipath-to-power-automate": {
-      "type": "http",
-      "url": "https://mcp.innovationalofficesolution.com/uipath-to-power-automate"
-    }
-  }
-}

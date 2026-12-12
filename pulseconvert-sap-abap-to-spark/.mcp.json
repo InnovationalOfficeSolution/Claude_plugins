@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "sap-abap-to-spark": {
-      "type": "http",
-      "url": "https://mcp.innovationalofficesolution.com/sap-abap-to-spark"
-    }
-  }
-}
