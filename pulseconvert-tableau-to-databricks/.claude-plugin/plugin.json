@@ -1,0 +1,30 @@
+{
+  "name": "pulseconvert-tableau-to-databricks",
+  "version": "1.0.0",
+  "description": "PulseConvert Tableau to Databricks Accelerator: assess Tableau .twb/.twbx workbooks, Hyper extracts, calculated fields, LOD expressions, Table Calculations, Tableau Prep flows, and user filters/RLS, estimate sprint complexity, translate to Databricks SQL, AI/BI Dashboards, Delta Lake, Lakeflow Declarative Pipelines & Unity Catalog, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/tableau-to-databricks/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "Tableau to Databricks",
+    "Convert Tableau to Databricks",
+    "Tableau Migration",
+    "Tableau LOD to Databricks SQL",
+    "Tableau Table Calculations to Window Functions",
+    "Hyper Extracts to Delta Lake",
+    "Tableau Prep to Lakeflow Declarative Pipelines",
+    "TWB TWBX Migration",
+    "Databricks AI/BI Dashboards",
+    "Databricks SQL",
+    "Unity Catalog Row Filters",
+    "Databricks Lakehouse",
+    "BI Modernization"
+  ]
+}
