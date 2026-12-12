@@ -1,0 +1,29 @@
+{
+  "name": "pulseconvert-redshift-to-databricks",
+  "version": "1.0.0",
+  "description": "PulseConvert Redshift to Databricks Migration Toolkit: assess Amazon Redshift SQL, PL/pgSQL stored procedures, DISTKEY/SORTKEY schemas, COPY/UNLOAD loads, Redshift Spectrum, materialized views, and AWS Glue pipelines, estimate sprint complexity, translate to Databricks SQL, Delta Lake, Auto Loader, Lakeflow Jobs & Unity Catalog, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/redshift-to-databricks/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "Redshift to Databricks",
+    "Amazon Redshift Migration",
+    "Redshift SQL to Databricks SQL",
+    "PL/pgSQL to Databricks",
+    "DISTKEY SORTKEY to Liquid Clustering",
+    "COPY UNLOAD to Auto Loader",
+    "Redshift Spectrum to Unity Catalog",
+    "AWS Glue to Lakeflow",
+    "Delta Lake",
+    "Unity Catalog",
+    "Databricks Lakehouse",
+    "Cloud Data Warehouse Modernization"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "pulseconvert-sap-reporting-to-fabric",
+  "version": "1.0.0",
+  "description": "PulseConvert SAP Reporting to Fabric Modernization Accelerator: assess SAP BW/BW4HANA BEx queries, InfoProviders, HANA calculation views, Analysis for Office workbooks, SAP Analytics Cloud stories, and ABAP/ALV reports, estimate sprint complexity, translate to Microsoft Fabric Lakehouse/Warehouse, Data Factory, Power BI Direct Lake semantic models & DAX, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/sap-reporting-to-fabric/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "SAP Reporting to Microsoft Fabric",
+    "SAP to Fabric",
+    "SAP BW to Fabric",
+    "BW/4HANA Migration",
+    "BEx Query to DAX",
+    "HANA Calculation Views to Fabric",
+    "Analysis for Office Migration",
+    "SAP Analytics Cloud to Power BI",
+    "ABAP ALV Report Modernization",
+    "Power BI Direct Lake",
+    "Fabric Data Factory",
+    "OneLake",
+    "Microsoft Fabric",
+    "BI Modernization"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "pulseconvert-excel-to-fabric",
+  "version": "1.0.0",
+  "description": "PulseConvert Excel to Fabric Accelerator: assess Excel .xlsx/.xlsm/.csv workbooks, Power Query transformations, VBA data-processing macros, formulas, pivot tables, and spreadsheet-based reporting, estimate sprint complexity, translate to Microsoft Fabric Lakehouse/Warehouse, Dataflow Gen2, PySpark notebooks, Data Factory pipelines & Power BI Direct Lake, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/excel-to-fabric/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "Excel to Microsoft Fabric",
+    "Excel Migration",
+    "Spreadsheet Modernization",
+    "Power Query to Dataflow Gen2",
+    "VBA to PySpark",
+    "Excel Formulas to DAX",
+    "Pivot Tables to Power BI",
+    "Excel to Lakehouse",
+    "Excel to Delta Tables",
+    "Fabric Data Factory",
+    "OneLake",
+    "Power BI Direct Lake",
+    "Microsoft Fabric",
+    "End-User Computing Modernization"
+  ]
+}
