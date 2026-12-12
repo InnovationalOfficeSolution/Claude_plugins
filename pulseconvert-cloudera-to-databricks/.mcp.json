@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cloudera-to-databricks": {
+      "type": "http",
+      "url": "https://mcp.innovationalofficesolution.com/cloudera-to-databricks"
+    }
+  }
+}

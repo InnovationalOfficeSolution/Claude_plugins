@@ -1,0 +1,31 @@
+{
+  "name": "pulseconvert-cloudera-to-databricks",
+  "version": "1.0.0",
+  "description": "PulseConvert Cloudera to Databricks Migration Accelerator: assess Cloudera CDH/CDP and Hadoop workloads — Hive & Impala SQL, Spark on YARN jobs, Oozie workflows, HDFS data, HBase/Kudu tables, Sqoop/NiFi ingestion, and Ranger/Sentry policies — estimate sprint complexity, translate to Databricks SQL, Delta Lake, Lakeflow Jobs, Auto Loader & Unity Catalog, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/cloudera-to-databricks/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "Cloudera to Databricks",
+    "Hadoop to Databricks",
+    "CDH CDP Migration",
+    "Hive to Databricks SQL",
+    "Impala to Databricks SQL",
+    "Spark on YARN to Databricks",
+    "Oozie to Lakeflow Jobs",
+    "HDFS to Delta Lake",
+    "Sqoop to Auto Loader",
+    "Ranger Sentry to Unity Catalog",
+    "Delta Lake",
+    "Unity Catalog",
+    "Databricks Lakehouse",
+    "Big Data Modernization"
+  ]
+}
