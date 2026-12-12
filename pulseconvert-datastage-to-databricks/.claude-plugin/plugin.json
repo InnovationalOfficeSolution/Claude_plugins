@@ -1,0 +1,30 @@
+{
+  "name": "pulseconvert-datastage-to-databricks",
+  "version": "1.0.0",
+  "description": "PulseConvert DataStage to Databricks Converter: assess IBM DataStage parallel and server jobs (.dsx/.isx exports), job sequences, Transformer stage logic, BASIC routines, shared containers, and parameter sets, estimate sprint complexity, convert to Databricks PySpark, Spark SQL, Lakeflow Declarative Pipelines, Lakeflow Jobs & Unity Catalog, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/datastage-to-databricks/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "DataStage to Databricks",
+    "IBM DataStage Migration",
+    "InfoSphere DataStage",
+    "DSX ISX Conversion",
+    "DataStage Parallel Jobs to PySpark",
+    "Transformer Stage to Spark SQL",
+    "Job Sequences to Lakeflow Jobs",
+    "DataStage Routines to Python",
+    "Lakeflow Declarative Pipelines",
+    "Delta Lake",
+    "Unity Catalog",
+    "Databricks Lakehouse",
+    "ETL Modernization"
+  ]
+}
