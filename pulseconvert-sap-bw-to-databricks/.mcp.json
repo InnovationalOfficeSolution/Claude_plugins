@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sap-bw-to-databricks": {
+      "type": "http",
+      "url": "https://mcp.innovationalofficesolution.com/sap-bw-to-databricks"
+    }
+  }
+}
