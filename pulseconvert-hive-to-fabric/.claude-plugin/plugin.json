@@ -1,0 +1,26 @@
+{
+  "name": "pulseconvert-hive-to-fabric",
+  "version": "1.0.0",
+  "description": "PulseConvert Hive to Microsoft Fabric Lakehouse Migration Engine: assess HiveQL (.hql) scripts, Hive Metastore DDL, Parquet/ORC partitions, UDFs, and Oozie workflows, estimate sprint complexity, translate to Fabric Spark SQL, PySpark & OneLake Delta tables, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/hive-to-fabric/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "Hive to Microsoft Fabric",
+    "Hive Migration",
+    "HiveQL to Spark SQL",
+    "Hive Metastore to OneLake",
+    "ORC Parquet to Delta",
+    "Oozie to Fabric Data Factory",
+    "Microsoft Fabric Lakehouse",
+    "PySpark",
+    "ETL Modernization"
+  ]
+}

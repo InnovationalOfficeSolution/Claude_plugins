@@ -1,277 +1,397 @@
 {
-  "name": "office-solution-ai-labs",
-  "owner": {
-    "name": "Office Solution AI Labs",
-    "email": "admin@innovationalofficesolution.com"
-  },
-  "metadata": {
-    "description": "Pulse Convert Enterprise Data & BI Migration Plugins for Claude Code by Office Solution AI Labs",
-    "version": "1.0.0"
-  },
-  "plugins": [
-    {
-      "name": "pulseconvert-informatica-to-databricks",
-      "source": "./pulseconvert-informatica-to-databricks",
-      "description": "PulseConvert Informatica to Databricks & Lakehouse Migration Engine",
-      "version": "1.0.0",
-      "author": {
-        "name": "Office Solution AI Labs",
-        "email": "admin@innovationalofficesolution.com"
-      },
-      "homepage": "https://innovationalofficesolution.com/",
-      "license": "Proprietary"
-    },
-    {
-      "name": "pulseconvert-ab-initio-to-databricks",
-      "source": "./ab-initio-to-databricks",
-      "description": "Ab Initio to Databricks & Lakehouse Migration Engine",
-      "version": "1.0.2",
-      "author": {
-        "name": "Office Solution AI Labs",
-        "email": "admin@innovationalofficesolution.com"
-      },
-      "homepage": "https://innovationalofficesolution.com/",
-      "license": "Proprietary"
-    },
-    {
-      "name": "pulseconvert-tableau-to-powerbi",
-      "source": "./pulseconvert-tableau-to-powerbi",
-      "description": "PulseConvert Tableau to Power BI Migration Engine",
-      "version": "1.0.0",
-      "author": {
-        "name": "Office Solution AI Labs",
-        "email": "admin@innovationalofficesolution.com"
-      },
-      "homepage": "https://innovationalofficesolution.com/",
-      "license": "Proprietary"
-    },
-    {
-      "name": "pulseconvert-alteryx-to-fabric",
-      "source": "./pulseconvert-alteryx-to-fabric",
-      "description": "PulseConvert Alteryx to Microsoft Fabric Migration Engine",
-      "version": "1.0.0",
-      "author": {
-        "name": "Office Solution AI Labs",
-        "email": "admin@innovationalofficesolution.com"
-      },
-      "homepage": "https://innovationalofficesolution.com/",
-      "license": "Proprietary"
-    },
-    {
-      "name": "pulseconvert-cognos-to-powerbi",
-      "source": "./pulseconvert-cognos-to-powerbi",
-      "description": "PulseConvert IBM Cognos to Power BI Migration Engine",
-      "version": "1.0.0",
-      "author": {
-        "name": "Office Solution AI Labs",
-        "email": "admin@innovationalofficesolution.com"
-      },
-      "homepage": "https://innovationalofficesolution.com/",
-      "license": "Proprietary"
-    },
-    {
-      "name": "pulseconvert-crystal-reports-to-powerbi",
-      "source": "./pulseconvert-crystal-reports-to-powerbi",
-      "description": "PulseConvert Crystal Reports to Power BI Migration Engine",
-      "version": "1.0.1",
-      "author": {
-        "name": "Office Solution AI Labs",
-        "email": "admin@innovationalofficesolution.com"
-      },
-      "homepage": "https://innovationalofficesolution.com/",
-      "license": "Proprietary"
-    },
-    {
-      "name": "pulseconvert-sap-bo-to-powerbi",
-      "source": "./pulseconvert-sap-bo-to-powerbi",
-      "description": "PulseConvert SAP BusinessObjects to Power BI Migration Engine",
-      "version": "1.0.0",
-      "author": {
-        "name": "Office Solution AI Labs",
-        "email": "admin@innovationalofficesolution.com"
-      },
-      "homepage": "https://innovationalofficesolution.com/",
-      "license": "Proprietary"
-    },
-    {
-      "name": "pulseconvert-microstrategy-to-powerbi",
-      "source": "./pulseconvert-microstrategy-to-powerbi",
-      "description": "PulseConvert MicroStrategy to Power BI Migration Engine",
-      "version": "1.0.0",
-      "author": {
-        "name": "Office Solution AI Labs",
-        "email": "admin@innovationalofficesolution.com"
-      },
-      "homepage": "https://innovationalofficesolution.com/",
-      "license": "Proprietary"
-    },
-    {
-      "name": "pulseconvert-qlikview-to-powerbi",
-      "source": "./pulseconvert-qlikview-to-powerbi",
-      "description": "PulseConvert QlikView to Power BI Migration Engine",
-      "version": "1.0.0",
-      "author": {
-        "name": "Office Solution AI Labs",
-        "email": "admin@innovationalofficesolution.com"
-      },
-      "homepage": "https://innovationalofficesolution.com/",
-      "license": "Proprietary"
-    },
-    {
-      "name": "pulseconvert-sas-to-fabric",
-      "source": "./pulseconvert-sas-to-fabric",
-      "description": "PulseConvert SAS to Microsoft Fabric Migration Engine",
-      "version": "1.0.0",
-      "author": {
-        "name": "Office Solution AI Labs",
-        "email": "admin@innovationalofficesolution.com"
-      },
-      "homepage": "https://innovationalofficesolution.com/",
-      "license": "Proprietary"
-    },
-    {
-      "name": "pulseconvert-ssrs-to-powerbi",
-      "source": "./pulseconvert-ssrs-to-powerbi",
-      "description": "PulseConvert SSRS to Power BI Migration Engine",
-      "version": "1.0.0",
-      "author": {
-        "name": "Office Solution AI Labs",
-        "email": "admin@innovationalofficesolution.com"
-      },
-      "homepage": "https://innovationalofficesolution.com/",
-      "license": "Proprietary"
-    },
-    {
-      "name": "pulseconvert-ssis-to-fabric",
-      "source": "./pulseconvert-ssis-to-fabric",
-      "description": "PulseConvert SSIS to Microsoft Fabric Migration Engine",
-      "version": "1.0.0",
-      "author": {
-        "name": "Office Solution AI Labs",
-        "email": "admin@innovationalofficesolution.com"
-      },
-      "homepage": "https://innovationalofficesolution.com/",
-      "license": "Proprietary"
-    },
-    {
-      "name": "pulseconvert-oracle-to-fabric",
-      "source": "./pulseconvert-oracle-to-fabric",
-      "description": "PulseConvert Oracle to Microsoft Fabric Migration Engine",
-      "version": "1.0.0",
-      "author": {
-        "name": "Office Solution AI Labs",
-        "email": "admin@innovationalofficesolution.com"
-      },
-      "homepage": "https://innovationalofficesolution.com/",
-      "license": "Proprietary"
-    },
-    {
-      "name": "pulseconvert-sql-to-fabric",
-      "source": "./pulseconvert-sql-to-fabric",
-      "description": "PulseConvert SQL Server to Microsoft Fabric Migration Engine",
-      "version": "1.0.0",
-      "author": {
-        "name": "Office Solution AI Labs",
-        "email": "admin@innovationalofficesolution.com"
-      },
-      "homepage": "https://innovationalofficesolution.com/",
-      "license": "Proprietary"
-    },
-    {
-      "name": "pulseconvert-azure-to-fabric",
-      "source": "./pulseconvert-azure-to-fabric",
-      "description": "PulseConvert Azure Synapse & ADF to Microsoft Fabric Consolidation Engine",
-      "version": "1.0.0",
-      "author": {
-        "name": "Office Solution AI Labs",
-        "email": "admin@innovationalofficesolution.com"
-      },
-      "homepage": "https://innovationalofficesolution.com/",
-      "license": "Proprietary"
-    },
-    {
-      "name": "pulseconvert-informatica-to-fabric",
-      "source": "./pulseconvert-informatica-to-fabric",
-      "description": "PulseConvert Informatica to Microsoft Fabric Migration Engine",
-      "version": "1.0.0",
-      "author": {
-        "name": "Office Solution AI Labs",
-        "email": "admin@innovationalofficesolution.com"
-      },
-      "homepage": "https://innovationalofficesolution.com/",
-      "license": "Proprietary"
-    },
-    {
-      "name": "pulseconvert-ssas-to-fabric",
-      "source": "./pulseconvert-ssas-to-fabric",
-      "description": "PulseConvert SSAS to Microsoft Fabric Migration Engine",
-      "version": "1.0.0",
-      "author": {
-        "name": "Office Solution AI Labs",
-        "email": "admin@innovationalofficesolution.com"
-      },
-      "homepage": "https://innovationalofficesolution.com/",
-      "license": "Proprietary"
-    },
-    {
-      "name": "pulseconvert-uipath-to-power-automate",
-      "source": "./pulseconvert-uipath-to-power-automate",
-      "description": "PulseConvert UiPath to Power Automate Migration Engine",
-      "version": "1.0.0",
-      "author": {
-        "name": "Office Solution AI Labs",
-        "email": "admin@innovationalofficesolution.com"
-      },
-      "homepage": "https://innovationalofficesolution.com/",
-      "license": "Proprietary"
-    },
-    {
-      "name": "pulseconvert-uipath-to-fabric",
-      "source": "./pulseconvert-uipath-to-fabric",
-      "description": "PulseConvert UiPath to Microsoft Fabric Migration Engine",
-      "version": "1.0.0",
-      "author": {
-        "name": "Office Solution AI Labs",
-        "email": "admin@innovationalofficesolution.com"
-      },
-      "homepage": "https://innovationalofficesolution.com/",
-      "license": "Proprietary"
-    },
-    {
-      "name": "pulseconvert-ms-access-to-fabric",
-      "source": "./pulseconvert-ms-access-to-fabric",
-      "description": "PulseConvert MS Access to Microsoft Fabric Migration Engine",
-      "version": "1.0.0",
-      "author": {
-        "name": "Office Solution AI Labs",
-        "email": "admin@innovationalofficesolution.com"
-      },
-      "homepage": "https://innovationalofficesolution.com/",
-      "license": "Proprietary"
-    },
-    {
-      "name": "pulseconvert-sap-to-fabric",
-      "source": "./pulseconvert-sap-to-fabric",
-      "description": "PulseConvert SAP to Fabric Data Model Accelerator",
-      "version": "1.0.0",
-      "author": {
-        "name": "Office Solution AI Labs",
-        "email": "admin@innovationalofficesolution.com"
-      },
-      "homepage": "https://innovationalofficesolution.com/",
-      "license": "Proprietary"
-    },
-    {
-      "name": "pulseconvert-sap-abap-to-spark",
-      "source": "./pulseconvert-sap-abap-to-spark",
-      "description": "PulseConvert SAP ABAP to Spark Accelerator",
-      "version": "1.0.0",
-      "author": {
-        "name": "Office Solution AI Labs",
-        "email": "admin@innovationalofficesolution.com"
-      },
-      "homepage": "https://innovationalofficesolution.com/",
-      "license": "Proprietary"
-    }
-  ]
+    "name":  "office-solution-ai-labs",
+    "owner":  {
+                  "name":  "Office Solution AI Labs",
+                  "email":  "admin@innovationalofficesolution.com"
+              },
+    "metadata":  {
+                     "description":  "Pulse Convert Enterprise Data \u0026 BI Migration Plugins for Claude Code by Office Solution AI Labs",
+                     "version":  "1.0.0"
+                 },
+    "plugins":  [
+                    {
+                        "name":  "pulseconvert-informatica-to-databricks",
+                        "source":  "./pulseconvert-informatica-to-databricks",
+                        "description":  "PulseConvert Informatica to Databricks \u0026 Lakehouse Migration Engine",
+                        "version":  "1.0.0",
+                        "author":  {
+                                       "name":  "Office Solution AI Labs",
+                                       "email":  "admin@innovationalofficesolution.com"
+                                   },
+                        "homepage":  "https://innovationalofficesolution.com/",
+                        "license":  "Proprietary"
+                    },
+                    {
+                        "name":  "pulseconvert-ab-initio-to-databricks",
+                        "source":  "./ab-initio-to-databricks",
+                        "description":  "Ab Initio to Databricks \u0026 Lakehouse Migration Engine",
+                        "version":  "1.0.2",
+                        "author":  {
+                                       "name":  "Office Solution AI Labs",
+                                       "email":  "admin@innovationalofficesolution.com"
+                                   },
+                        "homepage":  "https://innovationalofficesolution.com/",
+                        "license":  "Proprietary"
+                    },
+                    {
+                        "name":  "pulseconvert-tableau-to-powerbi",
+                        "source":  "./pulseconvert-tableau-to-powerbi",
+                        "description":  "PulseConvert Tableau to Power BI Migration Engine",
+                        "version":  "1.0.0",
+                        "author":  {
+                                       "name":  "Office Solution AI Labs",
+                                       "email":  "admin@innovationalofficesolution.com"
+                                   },
+                        "homepage":  "https://innovationalofficesolution.com/",
+                        "license":  "Proprietary"
+                    },
+                    {
+                        "name":  "pulseconvert-alteryx-to-fabric",
+                        "source":  "./pulseconvert-alteryx-to-fabric",
+                        "description":  "PulseConvert Alteryx to Microsoft Fabric Migration Engine",
+                        "version":  "1.0.0",
+                        "author":  {
+                                       "name":  "Office Solution AI Labs",
+                                       "email":  "admin@innovationalofficesolution.com"
+                                   },
+                        "homepage":  "https://innovationalofficesolution.com/",
+                        "license":  "Proprietary"
+                    },
+                    {
+                        "name":  "pulseconvert-cognos-to-powerbi",
+                        "source":  "./pulseconvert-cognos-to-powerbi",
+                        "description":  "PulseConvert IBM Cognos to Power BI Migration Engine",
+                        "version":  "1.0.0",
+                        "author":  {
+                                       "name":  "Office Solution AI Labs",
+                                       "email":  "admin@innovationalofficesolution.com"
+                                   },
+                        "homepage":  "https://innovationalofficesolution.com/",
+                        "license":  "Proprietary"
+                    },
+                    {
+                        "name":  "pulseconvert-crystal-reports-to-powerbi",
+                        "source":  "./pulseconvert-crystal-reports-to-powerbi",
+                        "description":  "PulseConvert Crystal Reports to Power BI Migration Engine",
+                        "version":  "1.0.1",
+                        "author":  {
+                                       "name":  "Office Solution AI Labs",
+                                       "email":  "admin@innovationalofficesolution.com"
+                                   },
+                        "homepage":  "https://innovationalofficesolution.com/",
+                        "license":  "Proprietary"
+                    },
+                    {
+                        "name":  "pulseconvert-sap-bo-to-powerbi",
+                        "source":  "./pulseconvert-sap-bo-to-powerbi",
+                        "description":  "PulseConvert SAP BusinessObjects to Power BI Migration Engine",
+                        "version":  "1.0.0",
+                        "author":  {
+                                       "name":  "Office Solution AI Labs",
+                                       "email":  "admin@innovationalofficesolution.com"
+                                   },
+                        "homepage":  "https://innovationalofficesolution.com/",
+                        "license":  "Proprietary"
+                    },
+                    {
+                        "name":  "pulseconvert-microstrategy-to-powerbi",
+                        "source":  "./pulseconvert-microstrategy-to-powerbi",
+                        "description":  "PulseConvert MicroStrategy to Power BI Migration Engine",
+                        "version":  "1.0.0",
+                        "author":  {
+                                       "name":  "Office Solution AI Labs",
+                                       "email":  "admin@innovationalofficesolution.com"
+                                   },
+                        "homepage":  "https://innovationalofficesolution.com/",
+                        "license":  "Proprietary"
+                    },
+                    {
+                        "name":  "pulseconvert-qlikview-to-powerbi",
+                        "source":  "./pulseconvert-qlikview-to-powerbi",
+                        "description":  "PulseConvert QlikView to Power BI Migration Engine",
+                        "version":  "1.0.0",
+                        "author":  {
+                                       "name":  "Office Solution AI Labs",
+                                       "email":  "admin@innovationalofficesolution.com"
+                                   },
+                        "homepage":  "https://innovationalofficesolution.com/",
+                        "license":  "Proprietary"
+                    },
+                    {
+                        "name":  "pulseconvert-sas-to-fabric",
+                        "source":  "./pulseconvert-sas-to-fabric",
+                        "description":  "PulseConvert SAS to Microsoft Fabric Migration Engine",
+                        "version":  "1.0.0",
+                        "author":  {
+                                       "name":  "Office Solution AI Labs",
+                                       "email":  "admin@innovationalofficesolution.com"
+                                   },
+                        "homepage":  "https://innovationalofficesolution.com/",
+                        "license":  "Proprietary"
+                    },
+                    {
+                        "name":  "pulseconvert-ssrs-to-powerbi",
+                        "source":  "./pulseconvert-ssrs-to-powerbi",
+                        "description":  "PulseConvert SSRS to Power BI Migration Engine",
+                        "version":  "1.0.0",
+                        "author":  {
+                                       "name":  "Office Solution AI Labs",
+                                       "email":  "admin@innovationalofficesolution.com"
+                                   },
+                        "homepage":  "https://innovationalofficesolution.com/",
+                        "license":  "Proprietary"
+                    },
+                    {
+                        "name":  "pulseconvert-ssis-to-fabric",
+                        "source":  "./pulseconvert-ssis-to-fabric",
+                        "description":  "PulseConvert SSIS to Microsoft Fabric Migration Engine",
+                        "version":  "1.0.0",
+                        "author":  {
+                                       "name":  "Office Solution AI Labs",
+                                       "email":  "admin@innovationalofficesolution.com"
+                                   },
+                        "homepage":  "https://innovationalofficesolution.com/",
+                        "license":  "Proprietary"
+                    },
+                    {
+                        "name":  "pulseconvert-oracle-to-fabric",
+                        "source":  "./pulseconvert-oracle-to-fabric",
+                        "description":  "PulseConvert Oracle to Microsoft Fabric Migration Engine",
+                        "version":  "1.0.0",
+                        "author":  {
+                                       "name":  "Office Solution AI Labs",
+                                       "email":  "admin@innovationalofficesolution.com"
+                                   },
+                        "homepage":  "https://innovationalofficesolution.com/",
+                        "license":  "Proprietary"
+                    },
+                    {
+                        "name":  "pulseconvert-sql-to-fabric",
+                        "source":  "./pulseconvert-sql-to-fabric",
+                        "description":  "PulseConvert SQL Server to Microsoft Fabric Migration Engine",
+                        "version":  "1.0.0",
+                        "author":  {
+                                       "name":  "Office Solution AI Labs",
+                                       "email":  "admin@innovationalofficesolution.com"
+                                   },
+                        "homepage":  "https://innovationalofficesolution.com/",
+                        "license":  "Proprietary"
+                    },
+                    {
+                        "name":  "pulseconvert-azure-to-fabric",
+                        "source":  "./pulseconvert-azure-to-fabric",
+                        "description":  "PulseConvert Azure Synapse \u0026 ADF to Microsoft Fabric Consolidation Engine",
+                        "version":  "1.0.0",
+                        "author":  {
+                                       "name":  "Office Solution AI Labs",
+                                       "email":  "admin@innovationalofficesolution.com"
+                                   },
+                        "homepage":  "https://innovationalofficesolution.com/",
+                        "license":  "Proprietary"
+                    },
+                    {
+                        "name":  "pulseconvert-informatica-to-fabric",
+                        "source":  "./pulseconvert-informatica-to-fabric",
+                        "description":  "PulseConvert Informatica to Microsoft Fabric Migration Engine",
+                        "version":  "1.0.0",
+                        "author":  {
+                                       "name":  "Office Solution AI Labs",
+                                       "email":  "admin@innovationalofficesolution.com"
+                                   },
+                        "homepage":  "https://innovationalofficesolution.com/",
+                        "license":  "Proprietary"
+                    },
+                    {
+                        "name":  "pulseconvert-ssas-to-fabric",
+                        "source":  "./pulseconvert-ssas-to-fabric",
+                        "description":  "PulseConvert SSAS to Microsoft Fabric Migration Engine",
+                        "version":  "1.0.0",
+                        "author":  {
+                                       "name":  "Office Solution AI Labs",
+                                       "email":  "admin@innovationalofficesolution.com"
+                                   },
+                        "homepage":  "https://innovationalofficesolution.com/",
+                        "license":  "Proprietary"
+                    },
+                    {
+                        "name":  "pulseconvert-uipath-to-power-automate",
+                        "source":  "./pulseconvert-uipath-to-power-automate",
+                        "description":  "PulseConvert UiPath to Power Automate Migration Engine",
+                        "version":  "1.0.0",
+                        "author":  {
+                                       "name":  "Office Solution AI Labs",
+                                       "email":  "admin@innovationalofficesolution.com"
+                                   },
+                        "homepage":  "https://innovationalofficesolution.com/",
+                        "license":  "Proprietary"
+                    },
+                    {
+                        "name":  "pulseconvert-uipath-to-fabric",
+                        "source":  "./pulseconvert-uipath-to-fabric",
+                        "description":  "PulseConvert UiPath to Microsoft Fabric Migration Engine",
+                        "version":  "1.0.0",
+                        "author":  {
+                                       "name":  "Office Solution AI Labs",
+                                       "email":  "admin@innovationalofficesolution.com"
+                                   },
+                        "homepage":  "https://innovationalofficesolution.com/",
+                        "license":  "Proprietary"
+                    },
+                    {
+                        "name":  "pulseconvert-ms-access-to-fabric",
+                        "source":  "./pulseconvert-ms-access-to-fabric",
+                        "description":  "PulseConvert MS Access to Microsoft Fabric Migration Engine",
+                        "version":  "1.0.0",
+                        "author":  {
+                                       "name":  "Office Solution AI Labs",
+                                       "email":  "admin@innovationalofficesolution.com"
+                                   },
+                        "homepage":  "https://innovationalofficesolution.com/",
+                        "license":  "Proprietary"
+                    },
+                    {
+                        "name":  "pulseconvert-sap-to-fabric",
+                        "source":  "./pulseconvert-sap-to-fabric",
+                        "description":  "PulseConvert SAP to Fabric Data Model Accelerator",
+                        "version":  "1.0.0",
+                        "author":  {
+                                       "name":  "Office Solution AI Labs",
+                                       "email":  "admin@innovationalofficesolution.com"
+                                   },
+                        "homepage":  "https://innovationalofficesolution.com/",
+                        "license":  "Proprietary"
+                    },
+                    {
+                        "name":  "pulseconvert-sap-abap-to-spark",
+                        "source":  "./pulseconvert-sap-abap-to-spark",
+                        "description":  "PulseConvert SAP ABAP to Spark Accelerator",
+                        "version":  "1.0.0",
+                        "author":  {
+                                       "name":  "Office Solution AI Labs",
+                                       "email":  "admin@innovationalofficesolution.com"
+                                   },
+                        "homepage":  "https://innovationalofficesolution.com/",
+                        "license":  "Proprietary"
+                    },
+                    {
+                        "name":  "pulseconvert-hive-to-fabric",
+                        "source":  "./pulseconvert-hive-to-fabric",
+                        "description":  "PulseConvert Hive to Microsoft Fabric Lakehouse Migration Engine",
+                        "version":  "1.0.0",
+                        "author":  {
+                                       "name":  "Office Solution AI Labs",
+                                       "email":  "admin@innovationalofficesolution.com"
+                                   },
+                        "homepage":  "https://innovationalofficesolution.com/",
+                        "license":  "Proprietary"
+                    },
+                    {
+                        "name":  "pulseconvert-oac-to-powerbi",
+                        "source":  "./pulseconvert-oac-to-powerbi",
+                        "description":  "PulseConvert Oracle Analytics Cloud (OAC) to Power BI Migration Engine",
+                        "version":  "1.0.0",
+                        "author":  {
+                                       "name":  "Office Solution AI Labs",
+                                       "email":  "admin@innovationalofficesolution.com"
+                                   },
+                        "homepage":  "https://innovationalofficesolution.com/",
+                        "license":  "Proprietary"
+                    },
+                    {
+                        "name":  "pulseconvert-oracle-to-databricks",
+                        "source":  "./pulseconvert-oracle-to-databricks",
+                        "description":  "PulseConvert Oracle to Databricks Lakehouse Accelerator",
+                        "version":  "1.0.0",
+                        "author":  {
+                                       "name":  "Office Solution AI Labs",
+                                       "email":  "admin@innovationalofficesolution.com"
+                                   },
+                        "homepage":  "https://innovationalofficesolution.com/",
+                        "license":  "Proprietary"
+                    },
+                    {
+                        "name":  "pulseconvert-redshift-to-fabric",
+                        "source":  "./pulseconvert-redshift-to-fabric",
+                        "description":  "PulseConvert AWS Redshift to Microsoft Fabric Migration Engine",
+                        "version":  "1.0.0",
+                        "author":  {
+                                       "name":  "Office Solution AI Labs",
+                                       "email":  "admin@innovationalofficesolution.com"
+                                   },
+                        "homepage":  "https://innovationalofficesolution.com/",
+                        "license":  "Proprietary"
+                    },
+                    {
+                        "name":  "pulseconvert-snowflake-to-databricks",
+                        "source":  "./pulseconvert-snowflake-to-databricks",
+                        "description":  "PulseConvert Snowflake to Databricks Migration Engine",
+                        "version":  "1.0.0",
+                        "author":  {
+                                       "name":  "Office Solution AI Labs",
+                                       "email":  "admin@innovationalofficesolution.com"
+                                   },
+                        "homepage":  "https://innovationalofficesolution.com/",
+                        "license":  "Proprietary"
+                    },
+                    {
+                        "name":  "pulseconvert-snowflake-to-fabric",
+                        "source":  "./pulseconvert-snowflake-to-fabric",
+                        "description":  "PulseConvert Snowflake to Microsoft Fabric Migration Engine",
+                        "version":  "1.0.0",
+                        "author":  {
+                                       "name":  "Office Solution AI Labs",
+                                       "email":  "admin@innovationalofficesolution.com"
+                                   },
+                        "homepage":  "https://innovationalofficesolution.com/",
+                        "license":  "Proprietary"
+                    },
+                    {
+                        "name":  "pulseconvert-teradata-to-databricks",
+                        "source":  "./pulseconvert-teradata-to-databricks",
+                        "description":  "PulseConvert Teradata to Databricks Accelerator",
+                        "version":  "1.0.0",
+                        "author":  {
+                                       "name":  "Office Solution AI Labs",
+                                       "email":  "admin@innovationalofficesolution.com"
+                                   },
+                        "homepage":  "https://innovationalofficesolution.com/",
+                        "license":  "Proprietary"
+                    },
+                    {
+                        "name":  "pulseconvert-ms-access-to-power-platform",
+                        "source":  "./pulseconvert-ms-access-to-power-platform",
+                        "description":  "PulseConvert Microsoft Access to Power Platform Migration Engine",
+                        "version":  "1.0.0",
+                        "author":  {
+                                       "name":  "Office Solution AI Labs",
+                                       "email":  "admin@innovationalofficesolution.com"
+                                   },
+                        "homepage":  "https://innovationalofficesolution.com/",
+                        "license":  "Proprietary"
+                    },
+                    {
+                        "name":  "pulseconvert-alteryx-to-databricks",
+                        "source":  "./pulseconvert-alteryx-to-databricks",
+                        "description":  "PulseConvert Alteryx to Databricks Accelerator",
+                        "version":  "1.0.0",
+                        "author":  {
+                                       "name":  "Office Solution AI Labs",
+                                       "email":  "admin@innovationalofficesolution.com"
+                                   },
+                        "homepage":  "https://innovationalofficesolution.com/",
+                        "license":  "Proprietary"
+                    },
+                    {
+                        "name":  "pulseconvert-sap-bw-to-databricks",
+                        "source":  "./pulseconvert-sap-bw-to-databricks",
+                        "description":  "PulseConvert SAP BW to Databricks Accelerator",
+                        "version":  "1.0.0",
+                        "author":  {
+                                       "name":  "Office Solution AI Labs",
+                                       "email":  "admin@innovationalofficesolution.com"
+                                   },
+                        "homepage":  "https://innovationalofficesolution.com/",
+                        "license":  "Proprietary"
+                    }
+                ]
 }

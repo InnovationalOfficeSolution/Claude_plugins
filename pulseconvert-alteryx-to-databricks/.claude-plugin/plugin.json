@@ -1,0 +1,26 @@
+{
+  "name": "pulseconvert-alteryx-to-databricks",
+  "version": "1.0.0",
+  "description": "PulseConvert Alteryx to Databricks Accelerator: assess Alteryx .yxmd workflows, .yxmc macros, .yxwz apps, In-DB tools, and spatial nodes, estimate sprint complexity, translate to Databricks PySpark, Delta Live Tables, Databricks SQL & Workflows, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/alteryx-to-databricks/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "Alteryx to Databricks",
+    "Alteryx Migration",
+    "Alteryx to PySpark",
+    "YXMD YXMC Migration",
+    "In-DB to Databricks SQL",
+    "Delta Live Tables",
+    "Databricks Workflows",
+    "Unity Catalog",
+    "ETL Modernization"
+  ]
+}

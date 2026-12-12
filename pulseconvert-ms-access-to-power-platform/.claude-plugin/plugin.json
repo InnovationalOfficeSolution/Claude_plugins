@@ -1,0 +1,25 @@
+{
+  "name": "pulseconvert-ms-access-to-power-platform",
+  "version": "1.0.0",
+  "description": "PulseConvert Microsoft Access to Power Platform Migration Engine: assess .accdb/.mdb databases, Jet/ACE SQL queries, VBA macros, Access Forms, and Reports, estimate sprint complexity, translate to Microsoft Dataverse, Power Apps, Power Automate & Power BI, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/ms-access-to-power-platform/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "MS Access to Power Platform",
+    "Access to Dataverse",
+    "Access to Power Apps",
+    "VBA to Power Automate",
+    "Access Reports to Power BI",
+    "ACCDB MDB Migration",
+    "Microsoft Power Platform",
+    "App Modernization"
+  ]
+}
