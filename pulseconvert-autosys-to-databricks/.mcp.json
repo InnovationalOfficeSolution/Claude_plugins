@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "autosys-to-databricks": {
+      "type": "http",
+      "url": "https://mcp.innovationalofficesolution.com/autosys-to-databricks"
+    }
+  }
+}

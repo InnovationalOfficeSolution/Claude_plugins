@@ -1,0 +1,30 @@
+{
+  "name": "pulseconvert-autosys-to-databricks",
+  "version": "1.0.0",
+  "description": "PulseConvert Autosys to Databricks Workflows Migration: assess AutoSys JIL job definitions, BOX/CMD/File Watcher jobs, start conditions and dependencies, calendars, global variables, machines, and alarms, estimate sprint complexity, translate to Databricks Workflows (Lakeflow Jobs) tasks, triggers, schedules & Databricks Asset Bundles, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/autosys-to-databricks/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "Autosys to Databricks",
+    "AutoSys Migration",
+    "JIL to Databricks Workflows",
+    "AutoSys to Lakeflow Jobs",
+    "Job Scheduler Modernization",
+    "BOX Jobs to Databricks Jobs",
+    "File Watcher to File Arrival Triggers",
+    "AutoSys Calendars to Cron Schedules",
+    "Databricks Asset Bundles",
+    "Databricks Workflows",
+    "Lakeflow Jobs",
+    "Databricks Lakehouse",
+    "Orchestration Modernization"
+  ]
+}

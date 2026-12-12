@@ -512,6 +512,18 @@
       },
       "homepage": "https://innovationalofficesolution.com/",
       "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-autosys-to-databricks",
+      "source": "./pulseconvert-autosys-to-databricks",
+      "description": "PulseConvert Autosys to Databricks Workflows Migration",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
     }
   ]
 }
