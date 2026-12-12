@@ -500,6 +500,18 @@
       },
       "homepage": "https://innovationalofficesolution.com/",
       "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-cobol-to-databricks",
+      "source": "./pulseconvert-cobol-to-databricks",
+      "description": "PulseConvert COBOL to Databricks Modernization Accelerator",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
     }
   ]
 }

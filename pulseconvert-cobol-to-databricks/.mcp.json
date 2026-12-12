@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cobol-to-databricks": {
+      "type": "http",
+      "url": "https://mcp.innovationalofficesolution.com/cobol-to-databricks"
+    }
+  }
+}
