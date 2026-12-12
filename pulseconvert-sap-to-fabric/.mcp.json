@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sap-to-fabric": {
+      "type": "http",
+      "url": "https://mcp.innovationalofficesolution.com/sap-to-fabric"
+    }
+  }
+}
