@@ -1,0 +1,31 @@
+{
+  "name": "pulseconvert-sap-data-ingestion-to-fabric",
+  "version": "1.0.0",
+  "description": "PulseConvert SAP Data Ingestion Accelerator for Fabric: assess SAP ECC & S/4HANA tables, CDS views, ODP/BW extractors, SLT replication, SAP HANA and BW sources, estimate sprint complexity, design full & delta (CDC) ingestion into Microsoft Fabric Data Factory, Mirroring, OneLake & Lakehouse medallion layers, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/sap-data-ingestion-to-fabric/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "SAP Data Ingestion",
+    "SAP to Microsoft Fabric",
+    "SAP ECC to Fabric",
+    "S/4HANA to Fabric",
+    "CDS Views Extraction",
+    "ODP Extractors",
+    "SAP SLT Replication",
+    "SAP CDC Delta Loads",
+    "Fabric Data Factory SAP Connector",
+    "Fabric Mirroring",
+    "OneLake",
+    "Lakehouse Medallion Architecture",
+    "Microsoft Fabric",
+    "Data Integration Modernization"
+  ]
+}
