@@ -1,0 +1,26 @@
+{
+  "name": "pulseconvert-azure-to-fabric",
+  "version": "1.0.0",
+  "description": "PulseConvert Azure Synapse & ADF to Microsoft Fabric Consolidation Engine: inspect dedicated/serverless SQL pools, Synapse Spark notebooks, ADF pipelines & ADLS Gen2, estimate F-SKU capacity & sprints, map workloads to Fabric, and schedule audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/azure-to-fabric/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "Azure to Microsoft Fabric",
+    "Synapse to Fabric",
+    "ADF to Fabric Data Factory",
+    "ADLS Gen2 Shortcuts",
+    "Synapse Spark Notebooks",
+    "Mapping Data Flows",
+    "Fabric Capacity F-SKU",
+    "Microsoft Fabric",
+    "Cloud Consolidation"
+  ]
+}
