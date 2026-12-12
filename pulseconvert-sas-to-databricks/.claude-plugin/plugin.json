@@ -1,0 +1,30 @@
+{
+  "name": "pulseconvert-sas-to-databricks",
+  "version": "1.0.0",
+  "description": "PulseConvert SAS to Databricks Migration Accelerator: assess SAS Base programs (.sas), DATA steps, macros, PROC SQL, statistical PROCs, SAS7BDAT datasets, and SAS DI Studio / Enterprise Guide jobs, estimate sprint complexity, translate to Databricks PySpark, Spark SQL, Delta Lake, Lakeflow Jobs & Unity Catalog, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/sas-to-databricks/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "SAS to Databricks",
+    "SAS Migration",
+    "SAS to PySpark",
+    "SAS DATA Step to PySpark",
+    "PROC SQL to Spark SQL",
+    "SAS Macros to Python",
+    "SAS7BDAT to Delta Lake",
+    "SAS DI Studio to Lakeflow",
+    "SAS Statistical PROCs to MLlib",
+    "Delta Lake",
+    "Unity Catalog",
+    "Databricks Lakehouse",
+    "Analytics Modernization"
+  ]
+}

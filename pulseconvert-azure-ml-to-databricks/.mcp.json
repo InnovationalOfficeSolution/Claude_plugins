@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "azure-ml-to-databricks": {
+      "type": "http",
+      "url": "https://mcp.innovationalofficesolution.com/azure-ml-to-databricks"
+    }
+  }
+}

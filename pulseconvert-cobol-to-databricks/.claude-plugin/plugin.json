@@ -1,0 +1,30 @@
+{
+  "name": "pulseconvert-cobol-to-databricks",
+  "version": "1.0.0",
+  "description": "PulseConvert COBOL to Databricks Modernization Accelerator: assess mainframe COBOL programs, copybooks, JCL job streams, VSAM/QSAM files, DB2 and IMS data, CICS transactions, and EBCDIC/packed-decimal layouts, estimate sprint complexity, translate to Databricks PySpark, Spark SQL, Delta Lake, Lakeflow Jobs & Unity Catalog, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/cobol-to-databricks/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "COBOL to Databricks",
+    "Mainframe Modernization",
+    "COBOL to PySpark",
+    "COBOL Copybooks to Delta Lake",
+    "JCL to Lakeflow Jobs",
+    "VSAM to Delta Lake",
+    "DB2 z/OS to Databricks",
+    "EBCDIC COMP-3 Conversion",
+    "CICS Batch Modernization",
+    "Delta Lake",
+    "Unity Catalog",
+    "Databricks Lakehouse",
+    "Legacy Modernization"
+  ]
+}
