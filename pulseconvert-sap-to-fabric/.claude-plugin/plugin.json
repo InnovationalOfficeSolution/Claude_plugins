@@ -1,0 +1,26 @@
+{
+  "name": "pulseconvert-sap-to-fabric",
+  "version": "1.0.0",
+  "description": "PulseConvert SAP to Fabric Data Model Accelerator: inspect SAP ECC 6.0 / S/4HANA core tables (BSEG, ACDOCA, VBAK, VBAP, MARA), ABAP CDS Views & TCURR currency conversion, estimate Medallion Lakehouse sizing, translate schemas to Fabric Delta & Direct Lake, and schedule audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/sap-to-fabric/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "SAP to Microsoft Fabric",
+    "SAP Data Model Accelerator",
+    "SAP ECC S4HANA Fabric",
+    "BSEG ACDOCA Delta Lake",
+    "ABAP CDS Views Fabric",
+    "SAP CDC Pipelines",
+    "TCURR Currency Conversion",
+    "Direct Lake Semantic Model",
+    "Microsoft Fabric"
+  ]
+}

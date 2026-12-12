@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "informatica-to-fabric": {
+      "type": "http",
+      "url": "https://mcp.innovationalofficesolution.com/informatica-to-fabric"
+    }
+  }
+}
