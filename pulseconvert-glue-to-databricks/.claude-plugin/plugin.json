@@ -1,0 +1,30 @@
+{
+  "name": "pulseconvert-glue-to-databricks",
+  "version": "1.0.0",
+  "description": "PulseConvert Glue to Databricks Migration Toolkit: assess AWS Glue PySpark/Scala ETL jobs, DynamicFrames and transforms, Glue Data Catalog databases, crawlers, job bookmarks, triggers and workflows, Glue Studio visual jobs, and Data Quality rules, estimate sprint complexity, translate to Databricks PySpark, Delta Lake, Auto Loader, Lakeflow Jobs, Lakeflow Declarative Pipelines & Unity Catalog, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/glue-to-databricks/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "Glue to Databricks",
+    "AWS Glue Migration",
+    "Glue ETL to PySpark",
+    "DynamicFrame to DataFrame",
+    "Glue Data Catalog to Unity Catalog",
+    "Glue Crawlers to Auto Loader",
+    "Glue Job Bookmarks to Incremental Processing",
+    "Glue Workflows to Lakeflow Jobs",
+    "Glue Data Quality to Lakeflow Expectations",
+    "Delta Lake",
+    "Unity Catalog",
+    "Databricks Lakehouse",
+    "ETL Modernization"
+  ]
+}

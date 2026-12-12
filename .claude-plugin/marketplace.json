@@ -536,6 +536,18 @@
       },
       "homepage": "https://innovationalofficesolution.com/",
       "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-glue-to-databricks",
+      "source": "./pulseconvert-glue-to-databricks",
+      "description": "PulseConvert Glue to Databricks Migration Toolkit",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
     }
   ]
 }
