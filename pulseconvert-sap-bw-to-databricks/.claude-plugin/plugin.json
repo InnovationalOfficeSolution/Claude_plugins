@@ -1,0 +1,26 @@
+{
+  "name": "pulseconvert-sap-bw-to-databricks",
+  "version": "1.0.0",
+  "description": "PulseConvert SAP BW to Databricks Accelerator: assess SAP BW InfoProviders, ADSOs, DTPs, Process Chains, BEx Queries, and ABAP transformations, estimate sprint complexity, translate to Databricks PySpark, Delta Live Tables, Unity Catalog & Workflows, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/sap-bw-to-databricks/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "SAP BW to Databricks",
+    "SAP BW/4HANA Migration",
+    "ADSO to Delta Lake",
+    "BEx Query to Databricks SQL",
+    "ABAP Routines to PySpark",
+    "Process Chains to Workflows",
+    "Unity Catalog",
+    "SAP Datasphere",
+    "Lakehouse Modernization"
+  ]
+}

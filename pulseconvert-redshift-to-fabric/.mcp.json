@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "redshift-to-fabric": {
+      "type": "http",
+      "url": "https://mcp.innovationalofficesolution.com/redshift-to-fabric"
+    }
+  }
+}
