@@ -152,6 +152,126 @@
       },
       "homepage": "https://innovationalofficesolution.com/",
       "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-hive-to-fabric",
+      "source": "./pulseconvert-hive-to-fabric",
+      "description": "PulseConvert Hive to Microsoft Fabric Lakehouse Migration Engine",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-oac-to-powerbi",
+      "source": "./pulseconvert-oac-to-powerbi",
+      "description": "PulseConvert Oracle Analytics Cloud (OAC) to Power BI Migration Engine",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-oracle-to-databricks",
+      "source": "./pulseconvert-oracle-to-databricks",
+      "description": "PulseConvert Oracle to Databricks Lakehouse Accelerator",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-redshift-to-fabric",
+      "source": "./pulseconvert-redshift-to-fabric",
+      "description": "PulseConvert AWS Redshift to Microsoft Fabric Migration Engine",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-snowflake-to-databricks",
+      "source": "./pulseconvert-snowflake-to-databricks",
+      "description": "PulseConvert Snowflake to Databricks Migration Engine",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-snowflake-to-fabric",
+      "source": "./pulseconvert-snowflake-to-fabric",
+      "description": "PulseConvert Snowflake to Microsoft Fabric Migration Engine",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-teradata-to-databricks",
+      "source": "./pulseconvert-teradata-to-databricks",
+      "description": "PulseConvert Teradata to Databricks Accelerator",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-ms-access-to-power-platform",
+      "source": "./pulseconvert-ms-access-to-power-platform",
+      "description": "PulseConvert Microsoft Access to Power Platform Migration Engine",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-alteryx-to-databricks",
+      "source": "./pulseconvert-alteryx-to-databricks",
+      "description": "PulseConvert Alteryx to Databricks Accelerator",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-sap-bw-to-databricks",
+      "source": "./pulseconvert-sap-bw-to-databricks",
+      "description": "PulseConvert SAP BW to Databricks Accelerator",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
     }
   ]
 }

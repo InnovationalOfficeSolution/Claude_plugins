@@ -1,0 +1,25 @@
+{
+  "name": "pulseconvert-oac-to-powerbi",
+  "version": "1.0.0",
+  "description": "PulseConvert Oracle Analytics Cloud (OAC) to Power BI Migration Engine: assess OAC RPD semantic models, Data Flows, DV workbooks, BI Publisher reports, and session variables, estimate sprint complexity, translate to Power BI Semantic Models, DAX & Direct Lake, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/oac-to-powerbi/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "OAC to Power BI",
+    "Oracle Analytics Cloud Migration",
+    "OAC RPD to Power BI",
+    "OBIEE OAC to DAX",
+    "BI Publisher to Paginated Reports",
+    "Power BI Semantic Model",
+    "Fabric Direct Lake",
+    "BI Modernization"
+  ]
+}
