@@ -1,0 +1,26 @@
+{
+  "name": "pulseconvert-snowflake-to-fabric",
+  "version": "1.0.0",
+  "description": "PulseConvert Snowflake to Microsoft Fabric Migration Engine: assess Snowflake SQL, Streams & Tasks, Snowpipe, Variant JSON, and RBAC policies, estimate sprint complexity, translate to Microsoft Fabric Warehouse, OneLake Delta & Data Factory, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/snowflake-to-fabric/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "Snowflake to Microsoft Fabric",
+    "Snowflake to Fabric",
+    "Snowflake Migration",
+    "Snowpark to Fabric PySpark",
+    "Snowpipe to Fabric",
+    "Microsoft Fabric Warehouse",
+    "OneLake Delta",
+    "Direct Lake",
+    "Cloud Modernization"
+  ]
+}

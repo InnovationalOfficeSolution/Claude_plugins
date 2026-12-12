@@ -1,0 +1,25 @@
+{
+  "name": "pulseconvert-redshift-to-fabric",
+  "version": "1.0.0",
+  "description": "PulseConvert AWS Redshift to Microsoft Fabric Migration Engine: assess Redshift DDL, DISTKEY/SORTKEY tables, stored procedures, Spectrum external tables, and COPY/UNLOAD jobs, estimate sprint complexity, translate to Fabric Warehouse T-SQL, Lakehouse Delta & Data Factory, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/redshift-to-fabric/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "AWS Redshift to Microsoft Fabric",
+    "Redshift Migration",
+    "Redshift to Fabric Warehouse",
+    "Redshift to T-SQL",
+    "Redshift Spectrum to OneLake",
+    "Microsoft Fabric",
+    "Data Factory",
+    "Warehouse Modernization"
+  ]
+}
