@@ -1,0 +1,26 @@
+{
+  "name": "pulseconvert-oracle-to-databricks",
+  "version": "1.0.0",
+  "description": "PulseConvert Oracle to Databricks Lakehouse Accelerator: assess Oracle PL/SQL packages, stored procedures, triggers, materialized views, and GoldenGate/ODI pipelines, estimate sprint complexity, translate to Spark SQL, PySpark, Delta Live Tables & Unity Catalog, and schedule migration audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/oracle-to-databricks/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "Oracle to Databricks",
+    "Oracle Migration",
+    "PL/SQL to PySpark",
+    "Oracle to Spark SQL",
+    "Delta Live Tables",
+    "Unity Catalog",
+    "Databricks Lakehouse",
+    "ODI to Databricks",
+    "Database Modernization"
+  ]
+}

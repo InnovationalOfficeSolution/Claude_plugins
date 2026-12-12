@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hive-to-fabric": {
+      "type": "http",
+      "url": "https://mcp.innovationalofficesolution.com/hive-to-fabric"
+    }
+  }
+}

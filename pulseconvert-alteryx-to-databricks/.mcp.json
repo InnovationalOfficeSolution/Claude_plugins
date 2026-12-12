@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "alteryx-to-databricks": {
+      "type": "http",
+      "url": "https://mcp.innovationalofficesolution.com/alteryx-to-databricks"
+    }
+  }
+}
