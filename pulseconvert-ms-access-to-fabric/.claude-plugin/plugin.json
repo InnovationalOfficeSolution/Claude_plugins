@@ -1,0 +1,26 @@
+{
+  "name": "pulseconvert-ms-access-to-fabric",
+  "version": "1.0.0",
+  "description": "PulseConvert MS Access to Microsoft Fabric Migration Engine: inspect .accdb/.mdb split databases, Jet SQL queries, VBA DoCmd macros & bound Forms, estimate upsizing complexity, translate patterns to Fabric SQL, Lakehouse & Power Apps, and schedule audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/ms-access-to-fabric/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "MS Access to Microsoft Fabric",
+    "ACCDB MDB Migration",
+    "Jet SQL to T-SQL",
+    "VBA DoCmd Modernization",
+    "Access Forms to Power Apps",
+    "Split Database Upsizing",
+    "Crosstab Pivot Migration",
+    "Microsoft Fabric",
+    "Database Modernization"
+  ]
+}

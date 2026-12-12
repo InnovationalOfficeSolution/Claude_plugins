@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "uipath-to-fabric": {
+      "type": "http",
+      "url": "https://mcp.innovationalofficesolution.com/uipath-to-fabric"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "pulseconvert-uipath-to-fabric",
+  "version": "1.0.0",
+  "description": "PulseConvert UiPath to Microsoft Fabric Migration Engine: inspect robot execution logs, Orchestrator queue analytics, Document Understanding & scraping payloads, estimate capacity sizing, map telemetry to Fabric Eventhouse, KQL & Delta Lake, and schedule audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/uipath-to-fabric/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "UiPath to Microsoft Fabric",
+    "UiPath Telemetry Analytics",
+    "Orchestrator Queue Analytics",
+    "Document Understanding Lakehouse",
+    "Fabric Eventhouse KQL",
+    "Real-Time Intelligence",
+    "OneLake Delta Lake",
+    "Process Mining Event Logs",
+    "Microsoft Fabric"
+  ]
+}

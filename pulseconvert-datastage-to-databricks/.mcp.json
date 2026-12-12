@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "datastage-to-databricks": {
+      "type": "http",
+      "url": "https://mcp.innovationalofficesolution.com/datastage-to-databricks"
+    }
+  }
+}
