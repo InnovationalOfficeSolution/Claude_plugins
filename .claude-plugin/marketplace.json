@@ -46,6 +46,18 @@
       "license": "Proprietary"
     },
     {
+      "name": "pulseconvert-tableau-to-databricks",
+      "source": "./pulseconvert-tableau-to-databricks",
+      "description": "PulseConvert Tableau to Databricks Accelerator",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
       "name": "pulseconvert-alteryx-to-fabric",
       "source": "./pulseconvert-alteryx-to-fabric",
       "description": "PulseConvert Alteryx to Microsoft Fabric Migration Engine",
@@ -130,6 +142,30 @@
       "license": "Proprietary"
     },
     {
+      "name": "pulseconvert-sap-reporting-to-fabric",
+      "source": "./pulseconvert-sap-reporting-to-fabric",
+      "description": "PulseConvert SAP Reporting to Fabric Modernization Accelerator",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-sap-data-ingestion-to-fabric",
+      "source": "./pulseconvert-sap-data-ingestion-to-fabric",
+      "description": "PulseConvert SAP Data Ingestion Accelerator for Fabric",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
       "name": "pulseconvert-ssrs-to-powerbi",
       "source": "./pulseconvert-ssrs-to-powerbi",
       "description": "PulseConvert SSRS to Power BI Migration Engine",
@@ -145,6 +181,78 @@
       "name": "pulseconvert-ssis-to-fabric",
       "source": "./pulseconvert-ssis-to-fabric",
       "description": "PulseConvert SSIS to Microsoft Fabric Migration Engine",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-excel-to-power-platform",
+      "source": "./pulseconvert-excel-to-power-platform",
+      "description": "PulseConvert Excel to Power Platform Accelerator",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-excel-to-fabric",
+      "source": "./pulseconvert-excel-to-fabric",
+      "description": "PulseConvert Excel to Fabric Accelerator",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-redshift-to-databricks",
+      "source": "./pulseconvert-redshift-to-databricks",
+      "description": "PulseConvert Redshift to Databricks Migration Toolkit",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-cloudera-to-databricks",
+      "source": "./pulseconvert-cloudera-to-databricks",
+      "description": "PulseConvert Cloudera to Databricks Migration Accelerator",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-datastage-to-databricks",
+      "source": "./pulseconvert-datastage-to-databricks",
+      "description": "PulseConvert DataStage to Databricks Converter",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-sas-to-databricks",
+      "source": "./pulseconvert-sas-to-databricks",
+      "description": "PulseConvert SAS to Databricks Migration Accelerator",
       "version": "1.0.0",
       "author": {
         "name": "Office Solution AI Labs",
