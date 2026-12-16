@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "netezza-to-databricks": {
+      "type": "http",
+      "url": "https://mcp.innovationalofficesolution.com/netezza-to-databricks"
+    }
+  }
+}

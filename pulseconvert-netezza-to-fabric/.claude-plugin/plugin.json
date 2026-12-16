@@ -1,0 +1,31 @@
+{
+  "name": "pulseconvert-netezza-to-fabric",
+  "version": "1.0.0",
+  "description": "PulseConvert Netezza Warehouse to Fabric Migration Accelerator: assess IBM Netezza (PureData / NPS) DISTRIBUTE ON/ORGANIZE ON tables, NZPLSQL stored procedures, nzsql scripts, nzload/external tables, and Netezza SQL, estimate sprint complexity and Fabric capacity, translate to Fabric Warehouse T-SQL, COPY INTO, OneLake & Data Factory pipelines, and schedule appliance decommissioning audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/netezza-to-fabric/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "Netezza to Fabric",
+    "Netezza Migration",
+    "IBM PureData Migration",
+    "Netezza Performance Server",
+    "NZPLSQL to T-SQL",
+    "nzload to COPY INTO",
+    "Netezza External Tables",
+    "DISTRIBUTE ON Migration",
+    "Fabric Warehouse",
+    "OneLake",
+    "Fabric Data Factory",
+    "Microsoft Fabric",
+    "Appliance Decommissioning",
+    "EDW Modernization"
+  ]
+}

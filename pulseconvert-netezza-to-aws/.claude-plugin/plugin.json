@@ -1,0 +1,31 @@
+{
+  "name": "pulseconvert-netezza-to-aws",
+  "version": "1.0.0",
+  "description": "PulseConvert Netezza Warehouse to AWS Migration Accelerator: assess IBM Netezza (PureData / NPS) DISTRIBUTE ON/ORGANIZE ON tables, NZPLSQL stored procedures, nzsql scripts, nzload/external tables, and Netezza SQL, estimate sprint complexity and Amazon Redshift sizing, translate to Redshift DISTKEY/SORTKEY, PL/pgSQL, S3 COPY & AWS Step Functions, and schedule appliance decommissioning audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/netezza-to-aws/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "Netezza to AWS",
+    "Netezza to Redshift",
+    "Netezza Migration",
+    "IBM PureData Migration",
+    "Netezza Performance Server",
+    "NZPLSQL to PL/pgSQL",
+    "DISTRIBUTE ON to DISTKEY",
+    "nzload to S3 COPY",
+    "Netezza External Tables",
+    "Amazon Redshift",
+    "AWS Step Functions",
+    "Amazon S3",
+    "Appliance Decommissioning",
+    "EDW Modernization"
+  ]
+}

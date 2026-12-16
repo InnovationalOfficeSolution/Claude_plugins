@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vmware-to-aws": {
+      "type": "http",
+      "url": "https://mcp.innovationalofficesolution.com/vmware-to-aws"
+    }
+  }
+}

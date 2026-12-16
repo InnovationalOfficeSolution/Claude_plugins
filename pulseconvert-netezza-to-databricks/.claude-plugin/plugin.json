@@ -1,0 +1,31 @@
+{
+  "name": "pulseconvert-netezza-to-databricks",
+  "version": "1.0.0",
+  "description": "PulseConvert Netezza to Databricks Migration: assess IBM Netezza (PureData / NPS) DISTRIBUTE ON/ORGANIZE ON tables, NZPLSQL stored procedures, nzsql scripts, nzload/external tables, and Netezza SQL, estimate sprint complexity and SQL Warehouse sizing, translate to Delta Lake liquid clustering, PySpark, Spark SQL, COPY INTO, Databricks Workflows & Unity Catalog, and schedule appliance decommissioning audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/netezza-to-databricks/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "Netezza to Databricks",
+    "Netezza Migration",
+    "IBM PureData Migration",
+    "Netezza Performance Server",
+    "NZPLSQL to PySpark",
+    "DISTRIBUTE ON to Liquid Clustering",
+    "nzload to COPY INTO",
+    "Netezza SQL to Spark SQL",
+    "Databricks Workflows",
+    "Predictive Optimization",
+    "Delta Lake",
+    "Unity Catalog",
+    "Databricks Lakehouse",
+    "EDW Modernization"
+  ]
+}
