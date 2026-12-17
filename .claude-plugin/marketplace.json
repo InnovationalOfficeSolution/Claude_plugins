@@ -421,7 +421,7 @@
       "name": "pulseconvert-sap-data-ingestion-to-fabric",
       "source": "./pulseconvert-sap-data-ingestion-to-fabric",
       "description": "PulseConvert SAP Data Ingestion Accelerator for Fabric",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "Office Solution AI Labs",
         "email": "admin@innovationalofficesolution.com"
@@ -757,6 +757,42 @@
       "name": "pulseconvert-netezza-to-databricks",
       "source": "./pulseconvert-netezza-to-databricks",
       "description": "PulseConvert Netezza to Databricks Migration",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-netezza-modernization",
+      "source": "./pulseconvert-netezza-modernization",
+      "description": "PulseConvert Netezza Warehouse Modernization Accelerator",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-azure-migrate",
+      "source": "./pulseconvert-azure-migrate",
+      "description": "PulseConvert Azure Migrate - Data Center to Azure Migration",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-aws-migrate",
+      "source": "./pulseconvert-aws-migrate",
+      "description": "PulseConvert AWS Migrate - Data Center to AWS Migration",
       "version": "1.0.0",
       "author": {
         "name": "Office Solution AI Labs",

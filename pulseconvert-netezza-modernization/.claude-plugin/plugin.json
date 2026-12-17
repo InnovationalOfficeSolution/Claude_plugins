@@ -1,0 +1,30 @@
+{
+  "name": "pulseconvert-netezza-modernization",
+  "version": "1.0.0",
+  "description": "PulseConvert Netezza Warehouse Modernization Accelerator: assess IBM Netezza (PureData / NPS) estates before a target platform is chosen, rank Microsoft Fabric, AWS (Amazon Redshift), Databricks, and Netezza Performance Server as a Service with effort estimates per target, compare how Netezza features convert on Fabric, Redshift & Databricks side by side, and schedule target platform decision workshops.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/netezza-modernization/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "Netezza Modernization",
+    "Netezza Migration",
+    "Netezza Target Platform Selection",
+    "IBM PureData Migration",
+    "Netezza Performance Server",
+    "Netezza to Fabric vs Redshift vs Databricks",
+    "NZPLSQL Migration",
+    "Netezza Estate Assessment",
+    "Microsoft Fabric",
+    "Amazon Redshift",
+    "Databricks Lakehouse",
+    "Appliance Decommissioning",
+    "EDW Modernization"
+  ]
+}

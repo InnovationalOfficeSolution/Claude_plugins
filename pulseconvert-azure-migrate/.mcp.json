@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "azure-migrate": {
+      "type": "http",
+      "url": "https://mcp.innovationalofficesolution.com/azure-migrate"
+    }
+  }
+}

@@ -2,7 +2,7 @@
   "mcpServers": {
     "sap-data-ingestion-to-fabric": {
       "type": "http",
-      "url": "https://mcp.innovationalofficesolution.com/sap-data-ingestion-to-fabric"
+      "url": "https://mcp.innovationalofficesolution.com/sap-ingestion-for-fabric"
     }
   }
 }

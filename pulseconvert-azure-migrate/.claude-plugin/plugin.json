@@ -1,0 +1,31 @@
+{
+  "name": "pulseconvert-azure-migrate",
+  "version": "1.0.0",
+  "description": "PulseConvert Azure Migrate: assess on-premises and other-cloud estates (VMware, Hyper-V and physical servers, SQL Server databases, IIS/ASP.NET web apps, file shares), estimate migration waves and target service mix, map workloads to Azure VMs, Azure SQL Managed Instance, App Service, managed disks & NSGs, and schedule data center exit audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/azure-migrate/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "Azure Migrate",
+    "Data Center to Azure",
+    "On-Premises to Azure",
+    "VMware to Azure",
+    "Hyper-V to Azure",
+    "Server Migration",
+    "SQL Server to Azure SQL Managed Instance",
+    "IIS to Azure App Service",
+    "Azure Database Migration Service",
+    "Azure Site Recovery",
+    "VM Rightsizing",
+    "Migration Wave Planning",
+    "Data Center Exit",
+    "Cloud Migration"
+  ]
+}

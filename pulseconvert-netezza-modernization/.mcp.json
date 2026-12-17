@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "netezza-modernization": {
+      "type": "http",
+      "url": "https://mcp.innovationalofficesolution.com/netezza-modernization"
+    }
+  }
+}
