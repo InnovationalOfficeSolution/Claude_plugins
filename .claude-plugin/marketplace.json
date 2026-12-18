@@ -778,9 +778,9 @@
       "license": "Proprietary"
     },
     {
-      "name": "pulseconvert-azure-migrate",
-      "source": "./pulseconvert-azure-migrate",
-      "description": "PulseConvert Azure Migrate - Data Center to Azure Migration",
+      "name": "pulseconvert-aws-to-azure",
+      "source": "./pulseconvert-aws-to-azure",
+      "description": "PulseConvert AWS to Azure Migration",
       "version": "1.0.0",
       "author": {
         "name": "Office Solution AI Labs",
@@ -790,9 +790,9 @@
       "license": "Proprietary"
     },
     {
-      "name": "pulseconvert-aws-migrate",
-      "source": "./pulseconvert-aws-migrate",
-      "description": "PulseConvert AWS Migrate - Data Center to AWS Migration",
+      "name": "pulseconvert-azure-to-aws",
+      "source": "./pulseconvert-azure-to-aws",
+      "description": "PulseConvert Azure to AWS Migration",
       "version": "1.0.0",
       "author": {
         "name": "Office Solution AI Labs",

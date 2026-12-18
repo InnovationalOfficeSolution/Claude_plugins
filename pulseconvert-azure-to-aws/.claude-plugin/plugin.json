@@ -1,0 +1,31 @@
+{
+  "name": "pulseconvert-azure-to-aws",
+  "version": "1.0.0",
+  "description": "PulseConvert Azure to AWS Migration: assess Azure estates (Virtual Machines and Managed Disks, Blob Storage, Azure SQL / Azure Database for PostgreSQL and MySQL, Azure Functions, AKS and ACR, VNets and NSGs, Microsoft Entra ID with Azure RBAC), estimate migration waves and target AWS service mix, map services to Amazon EC2 with AWS MGN, EBS, S3, RDS / Aurora, Lambda, EKS and ECR, VPC and Security Groups, and IAM Identity Center, and schedule cloud exit audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/azure-to-aws/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "Azure to AWS",
+    "Azure to AWS Migration",
+    "Cloud to Cloud Migration",
+    "Azure VM to EC2",
+    "AWS Application Migration Service",
+    "Blob Storage to S3",
+    "Azure SQL to RDS",
+    "Azure Functions to Lambda",
+    "AKS to EKS",
+    "VNet to VPC",
+    "Entra ID to IAM Identity Center",
+    "Bicep to CloudFormation",
+    "Cloud Exit",
+    "Multi-Cloud Migration"
+  ]
+}

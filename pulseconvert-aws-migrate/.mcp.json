@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "aws-migrate": {
-      "type": "http",
-      "url": "https://mcp.innovationalofficesolution.com/aws-migrate"
-    }
-  }
-}
