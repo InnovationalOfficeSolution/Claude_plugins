@@ -1,0 +1,30 @@
+{
+  "name": "pulseconvert-vmware-to-proxmox",
+  "version": "1.0.0",
+  "description": "PulseConvert VMware to Proxmox Migration: assess VMware vSphere estates (ESXi VMs, VMDK disks, vSAN / VMFS datastores, vSwitch and NSX networking, HA/DRS, snapshot backups), estimate migration waves and Proxmox cluster sizing, map components to Proxmox VE KVM/QEMU VMs, VirtIO drivers, Ceph or ZFS storage, Linux bridges / SDN, Proxmox HA and Proxmox Backup Server, and schedule VMware exit audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/vmware-to-proxmox/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "VMware to Proxmox",
+    "VMware Migration",
+    "VMware Exit",
+    "ESXi to Proxmox",
+    "vSphere to Proxmox VE",
+    "VMDK Import",
+    "KVM QEMU",
+    "VirtIO Drivers",
+    "vSAN to Ceph",
+    "Proxmox HA",
+    "Proxmox Backup Server",
+    "Virtualization Modernization",
+    "Data Center Modernization"
+  ]
+}

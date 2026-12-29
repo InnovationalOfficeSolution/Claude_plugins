@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "vmware-to-proxmox": {
+      "type": "http",
+      "url": "https://mcp.innovationalofficesolution.com/vmware-to-proxmox"
+    }
+  }
+}

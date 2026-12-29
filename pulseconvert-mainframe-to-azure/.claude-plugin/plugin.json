@@ -1,0 +1,31 @@
+{
+  "name": "pulseconvert-mainframe-to-azure",
+  "version": "1.0.0",
+  "description": "PulseConvert Mainframe to Azure Migration: assess IBM z/OS mainframe workloads (COBOL / PL/I programs, copybooks, JCL batch, CICS transactions, Db2 for z/OS, VSAM, IMS, RACF), recommend refactor or replatform and estimate effort, map components to C# / .NET or Java, Rocket Enterprise Server, Azure SQL, Azure Batch, API Management, Logic Apps IBM connectors & Entra ID, and schedule mainframe exit audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/mainframe-to-azure/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "Mainframe to Azure",
+    "Mainframe Migration",
+    "Mainframe Modernization",
+    "COBOL to C#",
+    "COBOL to Java",
+    "JCL to Azure Batch",
+    "CICS to API Management",
+    "Db2 z/OS to Azure SQL",
+    "VSAM to Azure SQL",
+    "Rocket Enterprise Server",
+    "Logic Apps IBM Connectors",
+    "RACF to Entra ID",
+    "Mainframe Exit",
+    "Legacy Modernization"
+  ]
+}

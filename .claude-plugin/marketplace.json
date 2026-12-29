@@ -800,6 +800,66 @@
       },
       "homepage": "https://innovationalofficesolution.com/",
       "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-vmware-to-proxmox",
+      "source": "./pulseconvert-vmware-to-proxmox",
+      "description": "PulseConvert VMware to Proxmox Migration",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-biztalk-to-azure-integration-services",
+      "source": "./pulseconvert-biztalk-to-azure-integration-services",
+      "description": "PulseConvert BizTalk to Azure Integration Services Modernization",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-greenplum-to-databricks",
+      "source": "./pulseconvert-greenplum-to-databricks",
+      "description": "PulseConvert Greenplum Warehouse to Databricks Migration",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-mainframe-to-aws",
+      "source": "./pulseconvert-mainframe-to-aws",
+      "description": "PulseConvert Mainframe to AWS Migration",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
+    },
+    {
+      "name": "pulseconvert-mainframe-to-azure",
+      "source": "./pulseconvert-mainframe-to-azure",
+      "description": "PulseConvert Mainframe to Azure Migration",
+      "version": "1.0.0",
+      "author": {
+        "name": "Office Solution AI Labs",
+        "email": "admin@innovationalofficesolution.com"
+      },
+      "homepage": "https://innovationalofficesolution.com/",
+      "license": "Proprietary"
     }
   ]
 }

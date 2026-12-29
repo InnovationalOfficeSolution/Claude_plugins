@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "biztalk-to-azure-integration-services": {
+      "type": "http",
+      "url": "https://mcp.innovationalofficesolution.com/biztalk-to-azure-integration-services"
+    }
+  }
+}

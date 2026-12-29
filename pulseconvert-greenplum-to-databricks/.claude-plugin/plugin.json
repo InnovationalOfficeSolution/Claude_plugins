@@ -1,0 +1,30 @@
+{
+  "name": "pulseconvert-greenplum-to-databricks",
+  "version": "1.0.0",
+  "description": "PulseConvert Greenplum Warehouse to Databricks Migration: assess Greenplum Database warehouses (DISTRIBUTED BY tables, append-optimized columnar partitions, PL/pgSQL functions, gpfdist / PXF external tables, gpload jobs, resource groups, MADlib), estimate sprint complexity and SQL Warehouse sizing, translate to Delta Lake liquid clustering, Spark SQL, Auto Loader, Databricks Workflows, Unity Catalog & MLflow, and schedule Greenplum retirement audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/greenplum-to-databricks/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "Greenplum to Databricks",
+    "Greenplum Migration",
+    "Greenplum Retirement",
+    "DISTRIBUTED BY to Liquid Clustering",
+    "Append-Optimized Tables to Delta",
+    "PL/pgSQL to Databricks",
+    "gpfdist PXF to Auto Loader",
+    "gpload to Workflows",
+    "MADlib to MLflow",
+    "Delta Lake",
+    "Unity Catalog",
+    "Databricks Lakehouse",
+    "EDW Modernization"
+  ]
+}

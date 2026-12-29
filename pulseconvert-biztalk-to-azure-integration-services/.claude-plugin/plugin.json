@@ -1,0 +1,30 @@
+{
+  "name": "pulseconvert-biztalk-to-azure-integration-services",
+  "version": "1.0.0",
+  "description": "PulseConvert BizTalk to Azure Integration Services Modernization: assess BizTalk Server applications (orchestrations, receive/send ports and adapters, maps, schemas and flat files, pipelines, Business Rules Engine, MessageBox, EDI / AS2, BAM), estimate modernization effort and Logic Apps / Service Bus sizing, map artifacts to Logic Apps Standard, Service Bus, API Management, Event Grid, Azure Functions & Integration Account, and schedule BizTalk retirement audits.",
+  "author": {
+    "name": "Office Solution AI Labs",
+    "email": "admin@innovationalofficesolution.com",
+    "url": "https://innovationalofficesolution.com/"
+  },
+  "homepage": "https://innovationalofficesolution.com/",
+  "privacyPolicyUrl": "https://mcp.innovationalofficesolution.com/biztalk-to-azure-integration-services/privacy.html",
+  "repository": "https://github.com/InnovationalOfficeSolution/Claude_plugins",
+  "license": "Proprietary",
+  "keywords": [
+    "PulseConvert",
+    "BizTalk to Azure",
+    "BizTalk Migration",
+    "BizTalk Modernization",
+    "BizTalk to Logic Apps",
+    "Azure Integration Services",
+    "Logic Apps Standard",
+    "Orchestrations to Logic App Workflows",
+    "MessageBox to Service Bus",
+    "BizTalk Maps to XSLT",
+    "Business Rules Engine Migration",
+    "EDI AS2 Integration Account",
+    "API Management",
+    "Integration Modernization"
+  ]
+}
