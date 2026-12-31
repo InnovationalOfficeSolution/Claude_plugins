@@ -805,7 +805,7 @@
       "name": "pulseconvert-vmware-to-proxmox",
       "source": "./pulseconvert-vmware-to-proxmox",
       "description": "PulseConvert VMware to Proxmox Migration",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": {
         "name": "Office Solution AI Labs",
         "email": "admin@innovationalofficesolution.com"

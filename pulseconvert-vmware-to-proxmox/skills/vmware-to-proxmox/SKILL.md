@@ -10,7 +10,7 @@ Use the bundled `vmware-to-proxmox` MCP server tools whenever the user asks abou
 ## Available MCP Tools
 
 1. `inspect_vmware_proxmox_scope`
-   - Use for questions about migration coverage for VM import and conversion, guest drivers and tools, storage and datastores, networking, high availability, and backup.
+   - Use for questions about migration coverage for VM conversion, guest drivers and tools, storage and datastores, networking, high availability, and backup.
    - Optional: `focus_area` (`'vm_import_and_conversion'`, `'guest_drivers_and_tools'`, `'storage_and_datastores'`, `'networking'`, `'high_availability'`, `'backup_and_operations'`, or `'all'`).
 
 2. `estimate_vmware_proxmox_migration`
