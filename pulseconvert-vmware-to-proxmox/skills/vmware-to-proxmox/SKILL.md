@@ -1,6 +1,6 @@
 ---
 name: vmware-to-proxmox
-description: Assess, estimate, and map VMware vSphere estates — ESXi virtual machines, VMDK disks, vSAN / VMFS datastores, vSwitch and NSX networking, VMware Tools, HA/DRS, and snapshot backups — to Proxmox Virtual Environment (KVM/QEMU VMs, VirtIO and QEMU guest agent, Ceph or ZFS storage, Linux bridges / SDN, Proxmox HA, Proxmox Backup Server). Use for VMware exits to Proxmox; for VMware to AWS prefer vmware-to-aws when installed.
+description: Assess, estimate, and map VMware vSphere estates — ESXi virtual machines, VMDK disks, vSAN / VMFS datastores, vSwitch and NSX networking, VMware Tools, HA/DRS, and snapshot backups — to Proxmox Virtual Environment (KVM/QEMU VMs, VirtIO and QEMU guest agent, Ceph or ZFS storage, Linux bridges / SDN, Proxmox HA, Proxmox Backup Server). Use for VMware exits to Proxmox.
 ---
 
 # VMware to Proxmox Migration Assistant
@@ -19,7 +19,7 @@ Use the bundled `vmware-to-proxmox` MCP server tools whenever the user asks abou
    - Optional: `host_count`, `storage_tb`, `windows_vm_count`, `uses_vsan`, `uses_nsx`.
 
 3. `translate_vmware_component_to_proxmox`
-   - Use for concrete VMware-to-Proxmox mappings and commands.
+   - Use for concrete VMware-to-Proxmox mappings and examples.
    - Required `feature_name` (string): `'ESXI_IMPORT_WIZARD'`, `'VMDK_DISK_IMPORT'`, `'VM_HARDWARE_TO_QM_CONFIG'`, `'VMWARE_TOOLS_TO_VIRTIO'`, `'PORT_GROUPS_TO_LINUX_BRIDGES'`, `'VSAN_TO_CEPH'`, `'HA_DRS_TO_PROXMOX_HA'`, or `'BACKUPS_TO_PROXMOX_BACKUP_SERVER'`.
 
 4. `schedule_vmware_proxmox_audit`
